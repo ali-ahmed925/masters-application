@@ -3,7 +3,7 @@
 Last updated: 29 Nov 2026. Written so that a new Claude session (on a new laptop) can resume all of Syed Ali Ahmed's scholarship work without the old conversation. Everything below is a summary; the detail lives in the files it points to.
 
 ## 0. How to resume
-1. Clone this repo to `~/masters` (the path matters for session resume, see §10).
+1. Clone this repo (`git clone git@github.com:ali-ahmed925/masters-application.git ~/masters`, private) to `~/masters` (the path matters for session resume, see §10).
 2. Read this file, then `ipcvai_letter/CLAUDE.md` (full fact bank and IPCVai knowledge), then `ipcvai_letter/STATUS.md` and `paris_saclay/STATUS.md`.
 3. Restore memory and sessions from `_claude_backup/` (see §10).
 

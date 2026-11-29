@@ -23,3 +23,4 @@ Two research efforts live in /home/owais/masters:
 - 28 Nov 2026: IPCVai motivation letter LOCKED as v5 (998 words); PDF/DOCX in masters/final_documents/; source ipcvai_letter/drafts/LETTER_LOCKED_2026-11-28_v5.md.
 - 28 Nov 2026: IPCVai letter RE-LOCKED as v6 (999 words) after 5 LLM reviews; PDF/DOCX in masters/final_documents/. Ali deliberately keeps the 'head start' lines and 'A master's is the only way' despite reviewer objections - do not suggest removing them again.
 - 29 Nov 2026: IPCVai letter LOCKED v8 (998 words), PDF/DOCX in masters/final_documents/.
+- 29 Nov 2026: whole ~/masters folder (incl. ID docs, Claude sessions in _claude_backup/, root CLAUDE.md handoff) pushed to PRIVATE GitHub repo git@github.com:ali-ahmed925/masters-application.git (SSH; repo-local author = ali-ahmed925 noreply). Laptop being returned to old employer; re-sync sessions + push before handover.
