@@ -1,0 +1,36 @@
+1. technical language is very important
+2. not talk about your personal story, it must show how you are fit and why are you motivated
+3. but start with a personal story, something highly motivating towards the research domain you were working in
+4. professors do not like stories , they like research words. They want to know how you come from one domain to want to rseaertrc or study in a different domain of same field.
+5. What made you transition to a niche research from a broader field while conveying a story is basically how you structure your first paragraph.
+--------
+1. why did i even start doing my bachelors in artificial intelligence so the story can start from that place so we can weave everything together
+2. and then in bachelors what modules intrigued me and what specific professor's work that intrigued me (so basicallly it might show that you have read the professor's work which is present in erasmus's modules as well, so you know you are like creating a sense of relevancy here. You have already read or worked on things present inside IPCV's coursebook)
+2nd paragraph
+3. work experience and everything i have gained so far, specificially mentioning about the CV related work done so that relevancy is present
+3rd para and 4th para
+4. we can weave third para with second like it must be a smooth transition, like third para can show because of your courses or research work why this programme attracts you
+last para
+5. mention that you come from a humbling background and summarize and mention why it makes you a strong fit.
+---------
+1. be yourself , tyr to be unique but techincal, a mix of both personalization and techincalism is needed especially in first para
+2. follow the guideleines of programme on writing the letter
+3. do not repeat your CV, your CV is different from SoP, i have done work in this and that (NO), lists the challenges you faced in that work and how you overcame those challenges and whta you learnt from those challenges and why they can help you in your masters
+4. dont write about financial resources, because erasmus is not need based scholarship.
+5. dont write about childhood passions and thatsw why they are opting for this masters, its highly commmon.
+6. Write about your courses and what specific you liked about those courses that made you want to apply to this programme
+7. write about the programme consortium, how studying in x, y, z university organizing this programme, how its gonna shape your cultural awareness, basically show you are ready for a cultutal challenges
+8. relevancy is the key, what you learnt and did in bachelors in how they are relevant to the masters you are applying for.
+9. write about the courses or universiites or cities or wahtever you liked about the programme. what you are going to sttudy why why u want to study this programme because of those courses or those countries.
+10. write about your future goals, if you want to do PHd, what you want to do in your masters, and whether will you be doing corporate or academics like PHd after it.
+--------------
+1. researcha bout the programe, what is its focus, how its different from other programmes, basicallly show them you know about the programe
+2. craft a strong introduction, state who you are, your motivation to apply and why this specific programme, why this programme is perfect fit and why you are perfect ft for them
+3. highlight academic and professional experience, how has your previous experiences shaped you so that you want to join iy
+4. personal motivation and future goals together, this has to be somwhat personal, future goals are very important
+---------------
+1. first understand what the programme is for and what they are looking for, sometimes in FAQ
+2. provide why you did bachelors in X field in first place and how its has influenced you to puruse for this programme after it
+3. learnings that you will get from taking this programme, how the courses in programme will help me close down on the goals i have in my mind (basically what i can extract from this programme)
+4. background(now this is the first video saying i can write about backgruond if i had to struggle which I had to in my case). I never had the previllege to high end computer systems to carry out research, the ECCV paper was done on a lend out laptop having oly 4050 which was also provided by my office on lend. i studied on need based scholarship in my university and rest was covered by my dad's boss. But this all is very personal and not technical, also does admission committe care about it, that i also dont know. but despite this i got excellent grades, wrote 3 papers, 1 of which requied GPU requirements. So yeah
+5. future goals which are realistic and reasonable

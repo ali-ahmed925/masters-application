@@ -1,0 +1,1092 @@
+gemini:
+## 1. Shortlist Verdict
+
+On a first read, this letter stands out immediately because it does not read like a template written by or for a committee. The progression from a coarse `16×16` anomaly heatmap to 3D projection limits and cross-view distillation feels earned, honest, and unusually concrete for an applicant finishing a bachelor's degree.
+
+On a careful second read, it would likely place Syed Ali Ahmed near the top of the motivation pile, though a committee member grading strictly by the stated preselection weights (70% academic track record in image/signal processing, programming, and maths; 20% motivation; 10% recommendations) would still check the file hard on two counts:
+
+* **Why it helps his case:** The research and engineering trail is real and specific (ECCV 2026 U&ME workshop first-author paper on DomainNet unlearning, 300+ papers surveyed with Dr Muhammad Zaigham Zaheer, Bytecorp multi-camera tracking, the MAD-Sim/VGGT 3D experiment), and the Real Madrid line at the end gives a genuine human touch without softening the technical seriousness.
+* **Why a committee member might hesitate:** The letter treats classical signal and image processing and 3D geometry slightly loosely at times, leaves a few factual/chronological details slightly loose or understated, and puts Budapest in Semester 1 (`Basic Image Processing Algorithms`) at the end of the programme argument (`"and the final research semester would let me work on the question"`). With roughly 25 places and 17 to 19 scholarships out of a reported 1,600+ applicants, motivation alone will not carry a weak technical dossier, but this letter gives the 20% motivation slot real weight and sets up a strong video and interview narrative.
+
+---
+
+## 2. Scores
+
+* **Overall: 8.2 / 10** — Strong, original, and technically grounded, held back slightly by a few precision slips and structural tangles in the final third.
+* **Opening and story: 9.0 / 10** — The coarse `16×16` heatmap hook and the through-line from patch granularity to single-view 3D limits work well across paragraphs.
+* **Research depth: 8.5 / 10** — Showing an unpublished 3D experiment that did not beat global matching (`2.5` points lower image AUROC) alongside the DomainNet unlearning finding and 300-paper survey is rare and credible.
+* **Evidence of image and signal processing, programming and maths: 7.0 / 10** — Mentioning 2D-FFT patch scoring, epipolar geometry/calibration, and Bytecorp's YOLOv8/BoT-SORT/3 FPS trade-off helps, though classical signal/image processing and maths are mostly referenced by name rather than demonstrated in depth.
+* **Reasons for the field (FAQ point 1): 8.5 / 10** — The shift from patch features to 2D frequency bands, frame-rate motion limits, and single-camera projection limits answers why this field matters to him without clichés.
+* **Reasons for IPCVai specifically (FAQ point 2): 7.5 / 10** — Connects well to Madrid's multi-view course, Bordeaux's compression/distillation course, and Csaba Benedek's point-cloud completion work, but misaligns the timing of Budapest and leaves out the fact that he has no formal image/signal processing course on his transcript.
+* **Long-term goal: 8.0 / 10** — Clear PhD direction in European 3D vision (distilling multi-view 3D knowledge into single-view models for missing parts) plus mentoring FAST-NUCES students.
+* **Personality and memorability: 9.0 / 10** — Working on a borrowed laptop over video calls, admitting a failed 3D baseline, and supporting Real Madrid since age five make him memorable in a natural way.
+* **Writing quality: 8.0 / 10** — Crisp, rhythmic prose that mostly avoids AI buzzwords, though it slips into a couple of colons, an em-dash-like turn of phrase, and occasional compression errors.
+
+---
+
+## 3. Three Strongest Parts
+
+1. **The contrast between patch grid limits and frame-rate limits:**
+
+> "With still images, the limit had been how much spatial detail each patch kept. Here, it was how much motion three frames per second could capture."
+
+2. **The honest account of what happened when forgetting tigers via sketches:**
+
+> "On DomainNet, we asked an energy-based model to forget tigers using only sketches. The tigers disappeared from the photographs, paintings and clipart too. With NegGrad, a standard method without our loss, the forgetting spread the same way, pointing to the shared backbone."
+
+3. **The move from a negative 3D result to a concrete research question:**
+
+> "Geometry alone did not improve detection, and missing parts were the hardest case. Where a part should be, the image often shows only background, which looks normal to a method scoring patches by their distance to normal features. A photograph is a projection of the object, and a missing part is lost in that projection."
+
+---
+
+## 4. Three Most Important Problems (With Exact Replacements)
+
+### Problem 1: Over-claiming what the 2D-FFT and projection arguments actually show
+
+In paragraph 2, saying `"it was the first time I treated an image as a signal rather than as features"` overstates things when the pipeline already ran on image patches and encoder features (`MVTec AD`, `0.967` vs `0.915` AUROC) and kept the `16×16` patch grid. Also, in paragraph 5, `"a missing part is lost in that projection"` is slightly imprecise: a missing part can be occluded from one viewpoint, or absent from the object/scene altogether, and background in a query view might simply not match an expected part rather than being "lost in projection" in every case.
+
+* **Replaces in Paragraph 2:**
+
+> "Still, it was the first time I treated an image as a signal rather than as features."
+
+* **Exact replacement (16 words vs. 18 words, saves 2 words):**
+
+> "Even so, it was the first time I scored frequency bands alongside patch features."
+
+* **Replaces in Paragraph 5:**
+
+> "A photograph is a projection of the object, and a missing part is lost in that projection."
+
+* **Exact replacement (16 words vs. 16 words, word-neutral):**
+
+> "A single photograph projects only one view, so an unseen or absent part leaves no cue."
+
+### Problem 2: Semester order and lab/research sequence in Paragraphs 7 and 8
+
+Paragraph 7 puts `"In Budapest, Csaba Benedek's group completes partial point clouds from laser scans..."` and then appends `", and the final research semester would let me work on the question."` Budapest is Semester 1, while Semester 4 is the internship and master's thesis at a research lab or company (and Bordeaux is Semester 3). Also, in Paragraph 8, claiming `"Mine has already begun, with a first-author paper"` while noting he has `"never worked in a lab"` can sound slightly paradoxical if a reader expects lab affiliation, even though his research with Syed Bilal Ahsan and Dr Muhammad Zaigham Zaheer happened remotely.
+
+* **Replaces in Paragraph 7:**
+
+> "In Budapest, Csaba Benedek's group completes partial point clouds from laser scans, the closest work I have found to my missing-parts problem, and the final research semester would let me work on the question."
+
+* **Exact replacement (34 words vs. 36 words, saves 2 words):**
+
+> "In Budapest, Csaba Benedek's group completes partial point clouds from laser scans, close to my missing-parts problem, and the fourth-semester thesis and internship would let me test multi-view to single-view distillation directly."
+
+### Problem 3: Missing context on his lack of a dedicated image/signal processing course and his current Wavetec role
+
+Since preselection weights image and signal processing heavily and the letter notes `"my current job is not in vision"`, leaving the gap between his A+ in Computer Vision / differential equations and his lack of a standalone image or signal processing course unaddressed invites committee skepticism. Cutting the slightly redundant summary at the end of Paragraph 2 (`"The heatmap stayed just as coarse, because the new stream also worked patch by patch."` — 16 words) pays for a crisp grounding line in Paragraph 7.
+
+* **Cut from Paragraph 2 (saves 16 words):**
+
+> "The heatmap stayed just as coarse, because the new stream also worked patch by patch."
+
+* **Replaces in Paragraph 7:**
+
+> "Every project in this letter was done around a degree or a job, and my current job is not in vision."
+
+* **Exact replacement (22 words vs. 20 words, +2 words, covered by the 16-word cut above):**
+
+> "Though my transcript has no standalone signal-processing course and my Wavetec role is in time-series forecasting rather than vision, my projects built that foundation."
+
+---
+
+## 5. Generic or AI-Sounding Sentences
+
+1. **Sentence:**
+
+> "This is what I want to explore at IPCVai." (Paragraph 1)
+
+* **Why it feels generic:** A flat transition line that could sit in almost any application.
+* **More human alternative (11 words vs. 9 words, +2 words; or use the cut in Problem 1):**
+
+> "That gap between language and spatial detail is what drew me to IPCVai."
+
+2. **Sentence:**
+
+> "That failure gave me my direction." (Paragraph 6)
+
+* **Why it feels slightly formulaic:** Short, punchy "failure gave me direction" phrasing is a common motivational trope.
+* **More human alternative (9 words vs. 6 words, +3 words):**
+
+> "Seeing where geometry fell short pointed me toward distillation."
+
+3. **Sentence:**
+
+> "For many students, a master's is where research begins. Mine has already begun, with a first-author paper and a question ready to pursue." (Paragraph 8)
+
+* **Why it feels slightly rhetorical/contrastive:** The "For many... Mine has..." contrast reads a bit like essay polish.
+* **More human alternative (18 words vs. 22 words, saves 4 words):**
+
+> "I already have an ECCV workshop first-author paper and a concrete question to carry into the programme."
+
+---
+
+## 6. Claims That Could Draw Skepticism or Tough Interview Questions
+
+* **"I led a team of three on my final-year project at FAST-NUCES, where I graduated cum laude... The system reached an image-level AUROC of 0.967 on 13 MVTec AD categories, up from a 0.915 baseline."**
+* *Interview risk:* You do not state the `0.952` pixel AUROC, and you mention no ablation separating the frozen BLIP-2 ViT-G/Q-Former/LLM setup, Mahalanobis scoring, and 2D-FFT patch stream. Expect questions on why image AUROC (`0.967`) is so much higher than spatial precision (`16×16` grid) and which component actually drove the gain.
+
+
+* **"`a survey of video anomaly detection with Dr Zaheer, then at MBZUAI` ... `Read and analysed 300+ papers.`"**
+* *Interview risk:* Because it is in preparation and unpublished (and Dr Zaheer has moved since the collaboration), committee members may ask what your exact contribution was versus co-authors and how you screened or synthesised 300+ papers.
+
+
+* **"`my first-author paper, accepted at the U&ME workshop at ECCV 2026` ... `What I could not see was where in the feature space the sketch and the photograph meet.`"**
+* *Interview risk:* On a 4-domain DomainNet subset with a ResNet-18 label-conditioned energy-based model, forgetting `tiger` from sketches also removed it from photos, paintings, and clipart, just like NegGrad. A sharp reviewer may ask whether your method added anything beyond confirming shared-representation entanglement, and why you frame that as an uncompleted visibility limit rather than the paper's main finding.
+
+
+* **"`matched DINOv2 patch features only against neighbours in 3D, using a frozen VGGT model's geometry ... Geometry alone did not improve detection, and missing parts were the hardest case.`"**
+* *Interview risk:* Image AUROC dropped by about `2.5` points compared with global matching, and roughly half of the missing-part ground truth in MAD-Sim lies on background. Be ready to explain how you separated true missing-part errors from background noise in your evaluation.
+
+
+* **"`At Bytecorp, I moved from static images to tracking people across three camera angles in a car showroom. When the client wanted six cameras on the same hardware, we dropped each stream to three frames per second.`"**
+* *Interview risk:* Dropping to `3 FPS` to scale from 3 to 6 streams on fixed hardware caused ID switches for fast walkers. A committee member may ask if you tested motion interpolation, appearance re-ID weighting, or selective frame sampling rather than uniform `3 FPS` downsampling.
+
+
+* **"`I have supported Real Madrid since I was five.`"**
+* *Interview risk:* It is charming and memorable, and fits Madrid, so it will likely help rather than hurt—just be sure not to let football take up more space than your academic case if a committee member prefers pure research focus.
+
+
+
+---
+
+## 7. Paragraph-by-Paragraph Audit (Keep, Tighten, or Cut)
+
+* **Paragraph 1 (Opening & FYP hook):** **Keep.** Sets up the `16×16` heatmap limit cleanly and introduces FAST-NUCES and cum laude standing.
+* **Paragraph 2 (Mahalanobis & 2D-FFT on MVTec AD + 300-paper survey):** **Keep, but trim.** Gives real technical substance (`0.967` vs `0.915` AUROC across 13 MVTec AD categories) and links to the video anomaly survey with Dr Zaheer; cut the redundant patch-grid sentence at the end to buy words for missing academic context.
+* **Paragraph 3 (Bytecorp multi-camera tracking & 3 FPS bottleneck):** **Keep.** Shows real engineering trade-offs outside clean benchmarks.
+* **Paragraph 4 (DomainNet unlearning & ECCV 2026 U&ME workshop paper):** **Keep.** Strongest proof of independent research output and representation thinking.
+* **Paragraph 5 (MAD-Sim / VGGT 3D experiment & single-view projection limit):** **Keep, with sharper wording.** Shows intellectual honesty about a negative result and bridges cleanly to 3D.
+* **Paragraph 6 (Distilling multi-view 3D knowledge into a single-camera model):** **Keep.** Articulates the core research direction and links to recent 3D-aware 2D foundation model work (like FiT3D-style progress on depth/correspondence).
+* **Paragraph 7 (Why IPCVai specifically & current non-vision work):** **Keep, with semester/course fixes.** Aligns Madrid (multi-view/epipolar geometry), Bordeaux (compression/distillation), and Budapest (Csaba Benedek's partial point-cloud completion), while clarifying the 4th-semester research work and lack of a standalone signal-processing course.
+* **Paragraph 8 (Borrowed laptop/video calls, ACM-AI leadership, pair projects):** **Keep, with slight tightening.** Grounded and human; shows readiness for collaborative lab/pair work.
+* **Paragraph 9 (Real Madrid, European PhD goal, helping FAST-NUCES students, closing line):** **Keep.** Ties the opening heatmap image back to the closing line with warmth and a clear long-term arc.
+
+There is **no whole paragraph I would cut**, though the second half of Paragraph 2 is the best place to trim words when making room for edits elsewhere.
+
+---
+
+## 8. Other Changes I Would Make (Style & Formatting Hygiene)
+
+Your style rules prohibit colons in the body text and require British spelling (`localise` is already British, good). A few small spots in the draft slip past those rules or leave minor gaps:
+
+* **Remove colons in the body text:**
+* Paragraph 2: `"information, such as texture, that the encoder's features missed."` (already comma-separated—keep it that way).
+* Paragraph 7: Replace `"IPCVai also teaches what happens before it, which is where my question started."` — no colon there, good, but watch out for any colon added during edits.
+* Paragraph 9: `"I have supported Real Madrid since I was five."` — clean, no colon.
+
+
+* **Check `16×16` and `3D` formatting:** Keep `16×16` and `3D` clean and consistent; avoid adding em dashes (`—`) or AI-favoured verbs (`delve`, `leverage`, `foster`, `showcase`, `crucial`, `pivotal`, `journey`).
+* **Keep your second first-author paper (IEEE OJCS text/fraudulent job postings) out of the letter:** Since IPCVai is image processing and computer vision and the 70% academic block weighs image/signal processing, programming, and maths, omitting the text-based job-posting paper keeps the letter focused on vision rather than diluting it with unrelated NLP work.
+
+If you want, we can do a tight pass on Paragraphs 5 to 9 to lock in the exact word count under 1,000 words while keeping every technical detail accurate to your file.
+
+grok:
+**1. Shortlist decision**
+
+Yes, this letter would put the applicant in my top group for the interview shortlist. The academic track record is already strong (cum laude, high rank, A+ in Computer Vision, first-author ECCV workshop paper, solid industrial tracking work). The letter itself is unusually coherent: it has a single, concrete question that grows organically from the applicant’s own projects and maps cleanly onto specific IPCVai courses and one named research group. Most letters at this stage either list projects or invent a vague “passion for AI.” This one does neither. Motivation is only 20 % of preselection, but when the letter is this focused it reduces risk on the interview and recommendation stages. I would advance it.
+
+**2. Scores (out of 10)**
+
+- Overall: 8.5  
+- Opening and story: 9 – The heatmap that is not sharp enough is a real, concrete hook that the rest of the letter keeps returning to.  
+- Research depth: 8.5 – Projects are described with enough technical specificity to be credible; the missing-parts observation is the strongest original insight.  
+- Evidence of image/signal processing, programming and maths: 7 – The 2D-FFT stream and Mahalanobis scoring show signal thinking; the CV course grade and multi-camera tracking show the rest. No dedicated signal-processing course is a mild gap that is not hidden.  
+- Reasons for the field (FAQ 1): 9 – The field interest is earned from successive failures rather than declared.  
+- Reasons for IPCVai specifically (FAQ 2): 8.5 – Named courses and Benedek’s group are correctly linked to the question; the “before the model” framing is distinctive.  
+- Long-term goal: 8 – Clear PhD direction in Europe that continues the same question; the FAST-NUCES mentoring clause is a light, true personal note.  
+- Personality and memorability: 8 – Real Madrid since age five, borrowed laptop, ACM-AI workshops. Not overdone.  
+- Writing quality: 8.5 – Controlled, technical, human, mostly free of the usual AI cadence.
+
+**3. Three strongest parts (quoted)**
+
+- “My interest in how images are represented began with a heatmap that was not sharp enough.”  
+- “A photograph is a projection of the object, and a missing part is lost in that projection. That took my question one step further back, to how an image is formed.”  
+- “Most AI programmes I looked at teach what happens inside a model. IPCVai also teaches what happens before it, which is where my question started.”
+
+**4. Three most important problems (exact sentence → exact replacement)**
+
+**Problem A** (over-claims the uniqueness of the FFT insight and risks sounding slightly proud of a still-coarse result)  
+Original: “Still, it was the first time I treated an image as a signal rather than as features.”  
+Replacement: “It was the first time I treated an image as a signal rather than as a bag of features.”  
+(Word count neutral; removes the slightly self-congratulatory “Still”.)
+
+**Problem B** (the 3D experiment is described accurately but ends on a pure negative that could be tightened)  
+Original: “Geometry alone did not improve detection, and missing parts were the hardest case.”  
+Replacement: “Geometry alone gave no gain, and missing parts remained the hardest case.”  
+(Shorter; keeps the honest failure.)
+
+**Problem C** (the closing sentence repeats the opening almost verbatim; committees notice circular rhetoric)  
+Original: “My interest began with a heatmap that was not sharp enough. At IPCVai, I want to learn how to build one that is.”  
+Replacement: “At IPCVai I want to learn how to build a representation that is sharp enough for the questions I care about.”  
+(Cuts the near-repetition; still ends on the same idea. Saves two words.)
+
+**5. Generic or AI-sounding sentences**
+
+Only one mild instance:  
+“I hope to contribute to European research through this work, while helping students at FAST-NUCES find opportunities in European labs, as my supervisor once did for me.”  
+
+More human alternative (same length):  
+“I hope the work can contribute to European research and, later, help students at FAST-NUCES reach European labs the way my supervisor once helped me.”
+
+No other sentences fall into the usual AI register.
+
+**6. Claims a committee member might doubt or probe in interview**
+
+- “Image-level AUROC of 0.967 \ldots up from a 0.915 baseline.” No ablation is mentioned. Expect a question on whether the FFT stream alone, the Mahalanobis stream alone, or their combination produced the gain.  
+- “A NegGrad control spread the same way, suggesting the spread comes from the shared backbone.” Reasonable inference, but an interviewer may ask for the exact metric used to measure “spread.”  
+- “Csaba Benedek’s group completes partial point clouds from laser scans, the closest work I have found to my missing-parts problem.” This is the only external research claim. It is plausible from the public description of the group, but the applicant should be ready to name one or two actual papers if asked.  
+- The 3D experiment “about 2.5 points lower” is honest; keep it. Interviewers respect negative results that are correctly interpreted.
+
+**7. Does every paragraph earn its place?**
+
+Yes, with one minor exception. The Bytecorp tracking paragraph is useful (motion vs spatial resolution) but is the weakest link in the chain of the central question. It could be cut entirely if the word count ever needs to free space; the letter would still cohere. Everything else advances either the technical question or the fit to IPCVai.
+
+**8. Anything else I would change**
+
+- The survey of 300+ papers is mentioned only in passing. One short clause could be added without cost by trimming elsewhere if the committee values breadth of reading, but it is not essential.  
+- Do not add the second first-author paper (fraudulent job posts). It is off-topic for this programme and would dilute the focus.  
+- The Real Madrid sentence is a genuine personality mark and is correctly placed; leave it.  
+- No need to mention the lack of a formal signal-processing course; the FFT work already compensates.
+
+Overall this is already a strong, distinctive letter. The three small edits above remove the only points of friction without changing length or voice.
+
+deepseek:
+## 1. Would this put the applicant in the top group?
+
+Yes, I would shortlist him for interview if the transcript and the ECCV workshop acceptance check out. The letter is memorable, technically specific, and it tells a coherent research story rather than listing courses. It would not automatically put him in my top five on the letter alone, because the 70% academic criterion is not maximised in the text and the IPCVai-specific paragraph is good but not as sharp as the research narrative. I would want to interview him to test the signal-processing and maths foundations, given that there is no dedicated image or signal processing course on the transcript.
+
+## 2. Scores
+
+Overall: **8/10**
+
+| Area | Score | Reasoning |
+|---|---:|---|
+| Opening and story | 9 | The heatmap opening is concrete, unusual, and returns at the end without feeling forced. |
+| Research depth | 9 | First-author ECCV workshop paper, a 300+ paper survey, anomaly detection, unlearning, and an honest negative 3D result. |
+| Evidence of image and signal processing, programming, maths | 7 | FFT, DINOv2, VGGT, YOLOv8, BoT-SORT and energy-based models are strong, but maths and signal-processing foundations are implied rather than shown. |
+| Reasons for the field | 9 | The representation question develops naturally from patch heatmaps to frequency features to 3D-aware distillation. |
+| Reasons for IPCVai specifically | 7 | Madrid, Bordeaux, Budapest and the thesis semester are mapped to the question, but some links are asserted and one overclaims access. |
+| Long-term goal | 8 | The PhD goal is specific and technically credible; the “contribute to European research” phrase is generic. |
+| Personality and memorability | 8 | Borrowed laptop, Real Madrid, and the failed 3D project are human touches; “I would not arrive empty-handed” is slightly smug. |
+| Writing quality | 8 | Strong control of sentence length and technical storytelling, but a few phrases are generic or overclaim. |
+
+## 3. Three strongest parts
+
+1. “My interest in how images are represented began with a heatmap that was not sharp enough.”
+2. “With still images, the limit had been how much spatial detail each patch kept. Here, it was how much motion three frames per second could capture.”
+3. “A photograph is a projection of the object, and a missing part is lost in that projection.”
+
+## 4. Three most important problems, with exact replacements
+
+**Problem 1. The survey sentence makes a doubtful factual claim.** “A method common across the 300+ papers” is not supported by the facts and could invite an awkward interview question.
+
+Replace:
+> “I computed the Mahalanobis distance of each patch's features from those of normal patches, a method common across the 300+ papers I read for a survey of video anomaly detection with Dr Zaheer, then at MBZUAI.”
+
+With:
+> “I scored each patch by its Mahalanobis distance from normal patches. That sat alongside a survey of video anomaly detection with Dr Zaheer, then at MBZUAI, where I read more than 300 papers.”
+
+This is shorter and removes the unsupported claim.
+
+**Problem 2. The Budapest sentence implies guaranteed access to a particular group.** The programme has a final internship and thesis semester, but the letter should not suggest it is arranged with Benedek’s group.
+
+Replace:
+> “In Budapest, Csaba Benedek's group completes partial point clouds from laser scans, the closest work I have found to my missing-parts problem, and the final research semester would let me work on the question.”
+
+With:
+> “In Budapest, Csaba Benedek's group completes partial point clouds from laser scans, the closest work I have found to my missing-parts problem, and the final thesis semester would let me test that link.”
+
+This is one word shorter and avoids the overclaim.
+
+**Problem 3. “The only way” is an overclaim.** A PhD, a research job, or a different master’s could also make this his main work.
+
+Replace:
+> “A master's is the only way to make this question my main work.”
+
+With:
+> “A master's would make this question my main work.”
+
+This is shorter and more defensible.
+
+## 5. Generic or AI-sounding sentences, with alternatives
+
+**A.**
+> “This is what I want to explore at IPCVai.”
+
+Better:
+> “I want to study that loss at IPCVai.”
+
+This is one word shorter and less generic.
+
+**B.**
+> “For many students, a master's is where research begins. Mine has already begun, with a first-author paper and a question ready to pursue.”
+
+Better:
+> “My research has already begun with a first-author paper and a question I want to pursue.”
+
+This is shorter and less rhetorical.
+
+**C.**
+> “I hope to contribute to European research through this work, while helping students at FAST-NUCES find opportunities in European labs, as my supervisor once did for me.”
+
+Better:
+> “I want to add to European work on 3D vision and help FAST-NUCES students find opportunities in European labs, as my supervisor once did for me.”
+
+This is one word shorter and less generic.
+
+## 6. Claims a committee member might doubt
+
+- “A method common across the 300+ papers” is the biggest one. Fix as above.
+- “The final research semester would let me work on the question” implies a placement that is not guaranteed. Fix as above.
+- “The only way” is too strong. Fix as above.
+- “Most AI programmes I looked at teach what happens inside a model. IPCVai also teaches what happens before it” is unverifiable and slightly generic. It is not fatal, but be ready to name the actual courses if asked.
+- “A model built from many views of an object knows its whole shape” is a simplification. It is acceptable as a hypothesis, but in interview do not present it as established fact.
+- “I would use that head start to help classmates through their first unfamiliar papers and failed experiments” risks sounding condescending. I would soften it or cut it if space is needed. It is not a serious problem, but it is the kind of line an interviewer may test.
+- “I would not arrive empty-handed” is memorable but slightly smug. I would cut it.
+
+## 7. Does every paragraph earn its place?
+
+Yes. I would not cut a whole paragraph. The Bytecorp paragraph is the most cuttable in principle, but it does useful work by showing a practical vision system and a different kind of resolution limit. The unlearning and 3D paragraphs are both necessary because they establish research depth and the missing-parts question.
+
+The one sentence I would cut entirely is:
+
+> “I would not arrive empty-handed.”
+
+It is the only line that edges towards boasting, and the paragraph works without it. Cutting it also gives you five words to spend elsewhere.
+
+## 8. Anything else I would change
+
+The biggest strategic gap is that the letter does not explicitly put the transcript evidence in front of the committee, even though the preselection is 70% academic track record. I would add the Computer Vision A+ by cutting a weaker clause. For example, replace:
+
+> “I led a team of three on my final-year project at FAST-NUCES, where I graduated cum laude.”
+
+With:
+
+> “I led a team of three on my final-year project at FAST-NUCES, where I graduated cum laude with an A+ in Computer Vision.”
+
+That adds six words. Pay for it by cutting “I would not arrive empty-handed” and using the shorter replacements above. Do not list all maths grades in the letter; the transcript will do that. But one explicit A+ in Computer Vision is worth the space because it directly answers the 70% criterion.
+
+I would keep the Real Madrid line. It is light, true, and gives the letter a pulse. I would also keep the final bookend. It is neat, but it works.
+
+chatgpt:
+# **IPCVai motivation letter assessment**
+
+**My overall judgement: This is a genuinely competitive letter, and I would put it in serious consideration for the interview shortlist. However, I would not automatically place it among the very strongest applications yet.**
+
+The letter has something that many technically qualified applicants lack: a research question that develops naturally across several projects. It does not simply claim an interest in computer vision. It shows how that interest emerged, how experiments changed the applicant's thinking, and why further study is necessary.
+
+There is also a clear connection between the applicant's previous work and the proposed research direction. The progression from patch-level anomaly detection, to cross-view tracking, to machine unlearning, to 3D-aware representations is intellectually interesting.
+
+But there are weaknesses. Some are more important than they might initially appear, particularly when this letter is competing against applicants with stronger formal image-processing backgrounds.
+
+## **1. Would I shortlist this applicant?**
+
+Interview shortlist contender
+
+**Yes, I would seriously consider interviewing this applicant.**
+
+Here is how I would read the application.
+
+**On the first read:**
+
+I would remember the applicant.
+
+The opening is effective. The heatmap is a concrete technical problem, and the applicant uses it to introduce a broader research interest. The letter has a recognisable identity rather than sounding like a collection of achievements assembled for an admissions committee.
+
+The Real Madrid detail also makes the applicant more memorable without taking over the letter.
+
+**On a careful second read:**
+
+I would find substantial technical evidence:
+
+- A final-year anomaly detection project with measurable results on MVTec AD.
+- Direct experience with patch features, Mahalanobis distance and Fourier-domain features.
+- A substantial video anomaly detection literature survey.
+- A first-author paper accepted at ECCV 2026.
+- Practical multi-camera tracking experience.
+- An emerging research interest in 3D-aware representations and knowledge distillation.
+
+This is a respectable research profile for a recent graduate.
+
+**My reservation:**
+
+The programme's stated preselection criteria allocate 70% to academic preparation in image and signal processing, programming and mathematics. The applicant has a good overall academic record and strong programming evidence, but the transcript does not contain a dedicated image or signal processing course.
+
+The letter compensates partly through practical research experience, but it cannot completely replace formal academic preparation.
+
+The mathematics grades are also good rather than exceptional. Linear Algebra B+ and Probability and Statistics B+ are not disqualifying, but they do not provide an obvious mathematical advantage over applicants with stronger records.
+
+I would therefore distinguish between two judgements:
+
+- **Research potential:** Strong.
+- **Demonstrated formal preparation in the programme's selection subjects:** Good, with an identifiable gap.
+
+That distinction matters. I would not reject this applicant for lacking a conventional computer vision research background. But I would want the interview to establish whether the applicant understands the mathematical foundations deeply enough to succeed in an intensive image-processing programme.
+
+My committee position would be: shortlist-worthy, but not an unquestionable top-tier candidate.
+
+## **2. Scores**
+
+These are my subjective scores based on the supplied application facts and letter, not predictions of actual admission probabilities.
+
+| Criterion                                                     | Score      |
+| ------------------------------------------------------------- | ---------- |
+| Opening and story                                             | 9.2/10     |
+| Research depth                                                | 8.8/10     |
+| Image/signal processing, programming and mathematics evidence | 7.5/10     |
+| Reasons for choosing the field                                | 9.2/10     |
+| Reasons for choosing IPCVai specifically                      | 8.8/10     |
+| Long-term goal                                                | 9.2/10     |
+| Personality and memorability                                  | 9.3/10     |
+| Writing quality                                               | 9.0/10     |
+| **Overall**                                                   | **8.8/10** |
+
+### **Why these scores?**
+
+**Opening and story — 9.2**
+
+The heatmap is a strong narrative device. It is technical, personal and directly relevant to the field. The story develops rather than merely introducing a list of accomplishments.
+
+**Research depth — 8.8**
+
+The applicant describes actual experimental decisions, results and limitations. The discussion of why missing parts are difficult is particularly good. The main limitation is that some projects have not been investigated deeply enough to support all the broader conclusions suggested by the narrative.
+
+**Image and signal processing, programming and mathematics — 7.5**
+
+The Fourier transform, patch representations, tracking, camera geometry and deep learning provide relevant evidence. However, there is no formal image-processing course, and the mathematical transcript is not outstanding. The letter also does not demonstrate much mathematical derivation or implementation detail beyond its project descriptions.
+
+**Reasons for choosing the field — 9.2**
+
+This is arguably the letter's strongest substantive element. The applicant has a specific intellectual problem that connects image representations, spatial information, geometry and 3D understanding.
+
+**Reasons for choosing IPCVai — 8.8**
+
+The course references are unusually specific. The connection between Madrid's multi-camera course, Bordeaux's distillation content and Budapest's partial point-cloud research is convincing. The applicant demonstrates an understanding of the programme's structure.
+
+**Long-term goal — 9.2**
+
+The PhD direction is specific and credible. The relationship between multi-view geometric knowledge and single-image understanding gives the applicant a research direction that could develop over several years.
+
+**Personality and memorability — 9.3**
+
+The borrowed laptop, video calls, Real Madrid reference and closing callback give the letter personality. These details do not feel manufactured.
+
+**Writing quality — 9.0**
+
+Very good control of technical explanations and narrative progression. There are a few sentences that are slightly too polished or make claims more confidently than the evidence warrants.
+
+## **3. The three strongest parts**
+
+These are the passages I would actively protect during editing.
+
+### **1. The opening**
+
+> My interest in how images are represented began with a heatmap that was not sharp enough.
+
+This is excellent.
+
+It does several things in very few words:
+
+- Introduces an actual technical problem.
+- Establishes a personal motivation.
+- Creates an image the reader can remember.
+- Provides a narrative thread that returns in the conclusion.
+
+I would not change this sentence.
+
+### **2. The missing-parts problem**
+
+> A photograph is a projection of the object, and a missing part is lost in that projection. That took my question one step further back, to how an image is formed.
+
+The conceptual progression is strong. The applicant is moving beyond anomaly scores towards the relationship between physical geometry and visual evidence.
+
+It is also an effective transition into the proposed research direction.
+
+I would retain the underlying idea, although I recommend a technical adjustment below.
+
+### **3. The programme-specific research connection**
+
+> The teacher in my idea has to recover 3D from many views, which Vision for Multiple or Moving Cameras in Madrid teaches from calibration and epipolar geometry upwards. The student inherits that knowledge through distillation, taught in Advanced Topics in Computer Vision in Bordeaux.
+
+This is one of the strongest reasons to admit the applicant.
+
+The courses are not simply being named. They are being assigned roles in a research plan.
+
+The connection is particularly effective because it establishes why the mobility structure matters. Madrid and Bordeaux contribute different parts of the applicant's proposed research.
+
+Do not replace this with generic praise of the programme.
+
+## **4. Three most important problems and exact replacements**
+
+These are the changes I would prioritise. I am deliberately not suggesting a complete rewrite.
+
+### **Problem 1: The comparison with other master's students**
+
+Original:
+
+> For many students, a master's is where research begins. Mine has already begun, with a first-author paper and a question ready to pursue.
+
+I would change this.
+
+The problem is not the underlying point. The applicant has genuine research experience and should communicate that.
+
+The problem is the comparison with other students. It risks sounding self-congratulatory, especially immediately after acknowledging never having worked in a research laboratory.
+
+A selection committee does not need to be told that the applicant is ahead of other students.
+
+**Replacement:**
+
+> I would bring experience of taking a research question from literature review through implementation, failed experiments and a first-author paper.
+
+This is more mature. It communicates the same advantage through evidence rather than comparison.
+
+It is also shorter.
+
+### **Problem 2: The unlearning paragraph makes an overly broad claim**
+
+Original:
+
+> Most unlearning methods treat a forgotten class as isolated, and I wanted to test that.
+
+This is potentially problematic.
+
+The statement characterises most unlearning methods without establishing that the applicant has surveyed the literature sufficiently to support that generalisation.
+
+More importantly, the actual experiment is more interesting than the generalisation. The experiment asks whether forgetting a class in one visual domain also affects its representations in other domains.
+
+**Replacement:**
+
+> I wanted to test whether forgetting a class in one visual domain would affect the same class in others.
+
+Then change:
+
+> With NegGrad, a standard method without our loss, the forgetting spread the same way, pointing to the shared backbone.
+
+To:
+
+> NegGrad produced the same spread, suggesting it was not specific to our loss.
+
+The revised passage is more scientifically careful.
+
+There is an important distinction here. The experiment suggests that cross-domain forgetting is not exclusive to the proposed method. It does not, by itself, establish that the shared backbone is definitively responsible.
+
+The replacement avoids claiming more than the experiment demonstrates.
+
+### **Problem 3: The explanation of missing parts is slightly oversimplified**
+
+Original:
+
+> A photograph is a projection of the object, and a missing part is lost in that projection.
+
+I understand what the applicant is trying to communicate, but the sentence is technically imprecise.
+
+A missing part is not necessarily lost in the projection. The difficulty is that an absent component can leave background pixels where the object would normally occupy the image. A detector trained to distinguish anomalous object features from normal object features may therefore receive little evidence of an anomaly.
+
+There is already a good explanation immediately before this sentence.
+
+**My recommendation is to delete this sentence entirely.**
+
+The preceding sentence already communicates the technical problem. The next sentence is the more important one:
+
+> That took my question one step further back, to how an image is formed.
+
+Keep that.
+
+The paragraph becomes tighter without losing its intellectual progression.
+
+## **5. Sentences that sound generic or slightly AI-written**
+
+I want to distinguish between genuinely problematic writing and sentences that are simply polished.
+
+Most of this letter does not sound AI-generated. In fact, its technical specificity is one of the reasons it works.
+
+However, a few sentences could be improved.
+
+| Original                                                         | My assessment                                 |
+| ---------------------------------------------------------------- | --------------------------------------------- |
+| "That failure gave me my direction."                             | Slightly manufactured transition.             |
+| "A master's is the only way to make this question my main work." | Generic justification for postgraduate study. |
+| "I would not arrive empty-handed."                               | Familiar application-letter phrasing.         |
+| "This is what I want to explore at IPCVai."                      | Functional but generic.                       |
+
+My suggested alternatives:
+
+**A. Original**
+
+> That failure gave me my direction.
+
+Replacement:
+
+> The result changed the question I wanted to pursue.
+
+This sounds more like someone reflecting on an actual experiment.
+
+**B. Original**
+
+> A master's is the only way to make this question my main work.
+
+Replacement:
+
+> I now want the time and research environment to pursue this question systematically.
+
+This is less formulaic and connects directly to the following paragraph about the applicant's research circumstances.
+
+**C. Original**
+
+> Since I started research, I have never worked in a lab, only on a borrowed laptop and often over video calls. IPCVai would change that, and I would not arrive empty-handed.
+
+Replacement:
+
+> Since I started research, I have never worked in a lab, only on a borrowed laptop and often over video calls. IPCVai would give me that research environment, while I would bring experience of independent projects and collaboration.
+
+This is more grounded, although I would personally consider retaining the original borrowed-laptop detail exactly as it is.
+
+**D. Original**
+
+> This is what I want to explore at IPCVai.
+
+Replacement:
+
+> I want to understand how these representations can retain the spatial detail that anomaly localisation requires.
+
+This is more technically specific, but it also anticipates material developed later. I would not necessarily make this change because the opening currently benefits from its simplicity.
+
+My preference is to change A and B, consider C, and leave D alone.
+
+## **6. Claims that could cause trouble in an interview**
+
+This is important. A strong letter creates expectations. Every technical claim gives an interviewer something they can ask the applicant to explain.
+
+I see six areas worth preparing.
+
+### **A. The 0.967 AUROC improvement**
+
+The letter says:
+
+> The system reached an image-level AUROC of 0.967 on 13 MVTec AD categories, up from a 0.915 baseline.
+
+This is a strong result. However, the supplied facts say there was no per-component ablation.
+
+An interviewer could ask:
+
+- How much of the improvement came from Mahalanobis scoring?
+- How much came from the FFT stream?
+- Did the frequency stream actually contribute independently?
+- How did you select the frequency bands?
+- Was the improvement consistent across all 13 categories?
+
+The applicant must be able to explain what was measured and what was not.
+
+**One improvement I strongly recommend:** Include the pixel-level AUROC as well.
+
+Replace the original sentence with:
+
+> Across 13 MVTec AD categories, image-level AUROC rose from 0.915 to 0.967; pixel-level AUROC reached 0.952.
+
+This is shorter than the original and adds another meaningful performance measure.
+
+It also better communicates that the work addressed both detection and localisation.
+
+### **B. The Mahalanobis and 300-paper connection**
+
+Original:
+
+> I computed the Mahalanobis distance of each patch's features from those of normal patches, a method common across the 300+ papers I read for a survey of video anomaly detection with Dr Zaheer, then at MBZUAI.
+
+The phrase "a method common across the 300+ papers" deserves scrutiny.
+
+The supplied facts establish that the applicant read 300+ papers. They do not establish how frequently Mahalanobis distance appeared in those papers.
+
+A committee member might ask which papers used it and whether the survey actually informed the implementation.
+
+I would make the connection less sweeping:
+
+> I computed the Mahalanobis distance of each patch's features from those of normal patches, drawing on ideas I had encountered while surveying video anomaly detection with Dr Zaheer, then at MBZUAI.
+
+This is more defensible, although slightly longer. If necessary, pay for the additional words by shortening the following sentence.
+
+### **C. The machine unlearning result**
+
+Original:
+
+> A sketch and a photograph of a tiger have almost nothing in common at the pixel level, yet the model held them as one concept.
+
+This is memorable, but the expression "held them as one concept" is an interpretation of the experiment.
+
+The applicant should be prepared to explain:
+
+- How the class was represented in the energy-based model.
+- What forgetting meant operationally.
+- How cross-domain forgetting was measured.
+- What the NegGrad control established.
+- Why this is evidence about shared representations.
+
+I would keep the sentence. It is a good way of communicating the result to a reader who is not an unlearning specialist.
+
+But the applicant must be able to defend the interpretation.
+
+### **D. The 3D project**
+
+Original:
+
+> Recently, without training either model, I matched DINOv2 patch features only against neighbours in 3D, using a frozen VGGT model's geometry, to find defects on objects seen from arbitrary viewpoints.
+
+This is potentially the most interesting technical claim in the letter, but also one of the most likely to generate detailed questions.
+
+An interviewer may ask:
+
+- How were the 3D neighbours constructed?
+- How were DINOv2 features associated with VGGT geometry?
+- What was the matching baseline?
+- Why did the geometry-based approach underperform?
+- How did the method handle missing components?
+- Why did global matching perform better?
+
+The applicant should be comfortable explaining the entire pipeline.
+
+I would not hide the negative result. In fact, disclosing that the experiment did not improve performance is a positive signal of research maturity.
+
+### **E. The proposed knowledge-distillation direction**
+
+Original:
+
+> A model built from many views of an object knows its whole shape, including the parts a single camera cannot see.
+
+This is the most important conceptual issue in the proposed research.
+
+A model trained on multiple views does not automatically know the complete shape. Its understanding depends on coverage, occlusion, reconstruction quality and the available supervision.
+
+I would soften the claim.
+
+**Replacement:**
+
+> A model trained on many views can build a more complete representation of an object's shape, including geometry that a single camera cannot observe.
+
+This retains the research motivation without assuming that multi-view models necessarily recover the entire object.
+
+The next sentence about distilling that knowledge into a single-image network then becomes more defensible.
+
+### **F. The relationship between courses and research**
+
+The letter says:
+
+> The student inherits that knowledge through distillation, taught in Advanced Topics in Computer Vision in Bordeaux.
+
+This is a slightly risky description.
+
+The supplied programme information establishes that the course covers distillation, compression and quantisation. It does not establish that the course specifically teaches distillation of multi-view geometric knowledge into single-image networks.
+
+The sentence is understandable as a proposed application of course material, but a particularly careful reader could interpret it as an assertion about the course's actual teaching content.
+
+I would change it to:
+
+> The student would inherit that knowledge through distillation, a technique covered in Advanced Topics in Computer Vision in Bordeaux.
+
+That is more accurate and preserves the intended connection.
+
+## **7. Does every paragraph earn its place?**
+
+My assessment:
+
+| Paragraph                                | Verdict    | Reason                                                                   |
+| ---------------------------------------- | ---------- | ------------------------------------------------------------------------ |
+| 1. Heatmap and final-year project        | Keep       | Excellent opening and motivation.                                        |
+| 2. Mahalanobis and FFT                   | Keep       | Direct evidence of image and signal processing.                          |
+| 3. Multi-camera tracking                 | Keep       | Relevant practical experience and connection to multi-view vision.       |
+| 4. Machine unlearning                    | Keep       | Demonstrates research maturity and representation-level thinking.        |
+| 5. 3D project                            | Keep       | Connects previous work to the proposed research problem.                 |
+| 6. Long-term research direction          | Keep       | Establishes a credible intellectual trajectory.                          |
+| 7. Why IPCVai and its courses            | Keep       | Essential programme-specific justification.                              |
+| 8. Research environment and contribution | Keep, edit | Good personal context, but the comparison with other students should go. |
+| 9. Mobility, personality and PhD goals   | Keep       | Adds personality and establishes longer-term commitment.                 |
+
+**I would not remove an entire paragraph.**
+
+There is, however, one sentence I would remove without replacement:
+
+> A photograph is a projection of the object, and a missing part is lost in that projection.
+
+The preceding sentence already explains the technical difficulty.
+
+I would also reconsider:
+
+> For many students, a master's is where research begins. Mine has already begun, with a first-author paper and a question ready to pursue.
+
+Replace it rather than simply deleting the evidence of prior research.
+
+### **Is the machine unlearning paragraph too tangential?**
+
+This is the one paragraph whose inclusion I would question most seriously.
+
+The paper concerns machine unlearning, not conventional image processing or 3D vision. An applicant with a strict 1,000-word limit could reasonably use those words to discuss more directly relevant work.
+
+However, I would retain it for three reasons:
+
+1. It is a first-author ECCV workshop paper.
+2. It demonstrates the ability to formulate and investigate a research question.
+3. It reinforces the broader interest in internal visual representations.
+
+It also differentiates the applicant from someone whose entire research experience consists of standard object detection and classification projects.
+
+I would not expand this paragraph. Its current length is appropriate.
+
+## **8. Additional changes I would consider**
+
+There are three further points.
+
+### **A. Make the academic preparation slightly more visible**
+
+The letter does not mention the applicant's Computer Vision grade of A+.
+
+Given the programme's emphasis on image and signal processing, this is potentially useful evidence.
+
+I would not add a sentence listing grades. The committee already has the transcript.
+
+However, there is an opportunity in the tracking paragraph to connect the practical experience to formal computer vision knowledge.
+
+The current sentence:
+
+> At Bytecorp, I moved from static images to tracking people across three camera angles in a car showroom.
+
+Could become:
+
+> At Bytecorp, I applied my computer vision training to tracking people across three camera angles in a car showroom.
+
+This is a small improvement, although I actually prefer the original's more natural opening.
+
+The transcript should do most of the work here.
+
+### **B. Do not remove the Real Madrid reference**
+
+I want to be explicit about this.
+
+> I have supported Real Madrid since I was five.
+
+Keep it.
+
+In an otherwise technical letter, this is a small, genuine personal detail.
+
+It also gives the committee a reason to remember the applicant. The sentence does not undermine the seriousness of the application.
+
+Some applicants try to make every sentence sound academically impressive. That often produces generic letters. This detail does the opposite.
+
+### **C. Keep the final sentence**
+
+> My interest began with a heatmap that was not sharp enough. At IPCVai, I want to learn how to build one that is.
+
+Keep this ending.
+
+It returns to the opening without merely repeating it. It also connects the applicant's motivation to the programme.
+
+I would not replace it with a generic statement about becoming a leading researcher or contributing to society.
+
+## **9. My final recommendation**
+
+If I were advising this applicant before submission, I would make only the following changes, in this order.
+
+| Priority | Change                                                                                    | Importance |
+| -------- | ----------------------------------------------------------------------------------------- | ---------- |
+| 1        | Remove the comparison with other master's students                                        | High       |
+| 2        | Make the unlearning claims more scientifically precise                                    | High       |
+| 3        | Include pixel-level AUROC 0.952                                                           | High       |
+| 4        | Correct the overstatement about what multi-view models know                               | High       |
+| 5        | Clarify the relationship between Bordeaux's distillation course and the proposed research | Medium     |
+| 6        | Remove the redundant missing-parts projection sentence                                    | Medium     |
+| 7        | Soften the generic transitions                                                            | Low        |
+| 8        | Reconsider the Mahalanobis/300-paper wording                                              | Medium     |
+
+### **What I would absolutely preserve**
+
+- The heatmap opening.
+- The technical progression through the projects.
+- The disclosure of unsuccessful experiments.
+- The specific Madrid–Bordeaux–Budapest research connection.
+- The borrowed laptop and video-call detail.
+- The PhD direction.
+- The Real Madrid reference.
+- The closing callback to the heatmap.
+
+### **My final committee assessment**
+
+There is an important distinction between this letter and a typical strong application.
+
+A typical strong applicant might say:
+
+"I have studied computer vision, completed several deep learning projects, published research and want to pursue advanced studies in AI."
+
+This applicant instead presents a sequence of unresolved technical questions.
+
+The heatmap was too coarse. Frequency-domain features improved detection but did not solve localisation. Multi-camera tracking exposed the limitations of temporal sampling. Unlearning experiments raised questions about shared representations. The 3D experiment revealed difficulties in detecting missing components when the expected region contains background.
+
+These experiences lead to a specific research direction.
+
+That is the letter's greatest strength.
+
+**However, there is one thing I would not overlook as a selection committee member.**
+
+The applicant's research interests are arguably more advanced than the formal academic preparation demonstrated by the transcript. The committee needs to establish whether the applicant can bridge that gap.
+
+The applicant should therefore prepare particularly well for questions about:
+
+- Fourier transforms and frequency-domain image processing.
+- Camera geometry and epipolar constraints.
+- Linear algebra and Mahalanobis distance.
+- Feature representations and contrastive learning.
+- Multi-view geometry and 3D reconstruction.
+- Knowledge distillation and its limitations.
+
+The interview could be decisive.
+
+
+## 1. Would it make my top group?
+
+Yes, on the motivation criterion. Most letters list interests, courses and ambitions. This one follows a single question as it develops. It starts with a coarse heatmap, moves to the frequency domain, then to temporal sampling, then representation, then image formation, and ends in a concrete research idea. Each step comes from something the applicant actually built, and two of the steps are honest failures. A committee member reads that as research maturity, and it is rare.
+
+Two limits. First, motivation is only 20% of preselection. The 70% for track record will be judged on a transcript with no image or signal processing course and B+ in Linear Algebra and in Probability and Statistics. The letter can't change those grades, but it can show the applicant knows where the gap is and that IPCVai fills it. At the moment it doesn't. Second, on a careful second read, a few claims go slightly beyond what the facts support. They don't hurt the first impression, but in an interview they could.
+
+## 2. Scores
+
+Overall: 8/10.
+
+- **Opening and story: 8.** The heatmap hook is concrete and true, and the bookend works. The second paragraph opens awkwardly and loses some momentum.
+- **Research depth: 9.** Strong for a bachelor's applicant: a first-author ECCV workshop paper, a reasoned control experiment (NegGrad), and a negative 3D result explained by its cause.
+- **Evidence of image/signal processing, programming, maths: 5.** The FFT stream is the only real signal-processing evidence. Maths never appears, and programming is only implied.
+- **Reasons for the field (FAQ 1): 8.** These are answered through the story rather than stated. That is the better way to do it, though a hurried reader has to infer them.
+- **Reasons for IPCVai (FAQ 2): 7.** The Madrid and Bordeaux course links are specific and well argued. But the course that best fits the letter's own theme, Basic Image Processing Algorithms, is missing.
+- **Long-term goal: 8.** It is a specific, testable PhD question grounded in a real failure. The European-contribution sentence at the end is generic.
+- **Personality and memorability: 7.** The borrowed laptop and Real Madrid are good, light and true. The "head start" passage tips into self-congratulation.
+- **Writing quality: 7.5.** It is clear and well varied, with a few clumsy joins and one logical slip in the 3D paragraph.
+
+## 3. The three strongest parts
+
+> "The system could describe an industrial defect in a full sentence, but its heatmap could only locate it in coarse blocks, because the vision encoder split each image into a 16×16 grid of patches."
+
+This is a precise, memorable contrast, and it sets up the whole letter.
+
+> "A sketch and a photograph of a tiger have almost nothing in common at the pixel level, yet the model held them as one concept. … What I could not see was where in the feature space the sketch and the photograph meet."
+
+This turns a published result into an open question instead of a trophy. It is exactly what a research committee wants to see.
+
+> "Since I started research, I have never worked in a lab, only on a borrowed laptop and often over video calls."
+
+It is honest and specific, and it does more for the applicant's credibility than any adjective could.
+
+Leave these three alone.
+
+## 4. The three most important problems
+
+### Problem 1: The second paragraph implies more than the facts support
+
+There are two issues. "A method common across the 300+ papers" suggests that the video-anomaly survey papers commonly use patch-level Mahalanobis scoring. A reviewer who knows the field may doubt it. Next, the AUROC sentence directly follows the FFT description, so it reads as if the FFT caused the gain. There was no per-component ablation, and both streams were added together.
+
+Replace:
+> "I computed the Mahalanobis distance of each patch's features from those of normal patches, a method common across the 300+ papers I read for a survey of video anomaly detection with Dr Zaheer, then at MBZUAI." (36 words)
+
+with:
+> "I scored each patch by the Mahalanobis distance of its features from normal ones, a tool I had met often in the 300+ papers I read for a survey of video anomaly detection with Dr Zaheer, then at MBZUAI." (39 words)
+
+Replace:
+> "The system reached an image-level AUROC of 0.967 on 13 MVTec AD categories, up from a 0.915 baseline." (18 words)
+
+with:
+> "With both streams, image-level AUROC rose from 0.915 to 0.967 on 13 MVTec AD categories." (15 words)
+
+Net change: 0 words.
+
+### Problem 2: The Budapest image-processing course is missing
+
+The letter's central theme is "what happens before" the model. Semester 1 has a course that teaches exactly that, including Fourier-domain filtering, and the applicant's transcript has no such course. Naming it does two jobs. It shows the applicant has read the curriculum, and it quietly addresses the 70% criterion by admitting the gap and showing where it gets filled.
+
+Replace:
+> "IPCVai also teaches what happens before it, which is where my question started." (13 words)
+
+with:
+> "IPCVai also teaches what happens before it, beginning in Budapest with Basic Image Processing Algorithms, where I would finally study the frequency-domain methods none of my courses covered." (28 words, +15)
+
+Pay for it by cutting, from the eighth paragraph:
+> "For many students, a master's is where research begins. Mine has already begun, with a first-author paper and a question ready to pursue." (−23 words)
+
+This cut is worth making even without the new sentence (see Problem 3). Without it, "that head start" in the next sentence no longer has a referent, so replace:
+> "In pair projects, I would use that head start to help classmates through their first unfamiliar papers and failed experiments, as I did running workshops as head of ACM-AI at FAST-NUCES." (31 words)
+
+with:
+> "In pair projects, I would share what I learned the hard way about reading unfamiliar papers and surviving failed experiments, as I did running workshops as head of ACM-AI at FAST-NUCES." (31 words)
+
+Net change: −8 words. The paragraph now reads "IPCVai would change that, and I would not arrive empty-handed. In pair projects, I would share…", which flows well.
+
+### Problem 3: A logical slip and an overclaim in the 3D section
+
+"A missing part is lost in that projection" isn't quite right. The part is missing from the object, not lost by projection. What projection loses is depth, so the gap shows whatever is behind it. Separately, "missing parts that today need 3D sensors to find" will draw a challenge. 2D methods already detect missing components on MVTec AD (missing transistors, missing cable wires). The applicant's real point is about arbitrary viewpoints.
+
+Replace:
+> "A photograph is a projection of the object, and a missing part is lost in that projection." (17 words)
+
+with:
+> "A photograph is a projection, and a projection records only what is in front of the camera." (16 words)
+
+Replace:
+> "If it can, one ordinary camera could catch missing parts that today need 3D sensors to find." (17 words)
+
+with:
+> "If it can, one ordinary camera might be enough to catch missing parts on objects seen from any angle." (19 words)
+
+Net change: +1 word.
+
+## 5. Sentences that sound generic
+
+> "This is what I want to explore at IPCVai."
+
+"Explore" is filler, and the sentence could close any letter. Use "IPCVai teaches both halves of that question." (−1 word). It also sets up the "before/inside" contrast in the programme paragraph.
+
+> "I hope to contribute to European research through this work, while helping students at FAST-NUCES find opportunities in European labs, as my supervisor once did for me."
+
+"Contribute to European research" appears in hundreds of Erasmus letters. The sentence also has a factual problem (see section 6). Use "I would also like to help students at FAST-NUCES reach labs in Europe, as my supervisor once helped me reach Dr Zaheer." (22 words, −5).
+
+> "A master's is the only way to make this question my main work."
+
+"The only way" is an overclaim, since a direct PhD route exists in some countries. Use "A master's would make this question my main work for the first time." (word-neutral).
+
+> "Still, it was the first time I treated an image as a signal rather than as features."
+
+This isn't generic, but it is close to the banned "X, not Y" shape. "Still, it was the first time I had treated an image as a signal." (−3) loses little. This one is a matter of taste.
+
+"That failure gave me my direction" is slightly formulaic, but it is short and earned by the paragraph before it. I would keep it. "Detect, localise and explain" is a list of three, but it is descriptive rather than rhetorical, so also keep.
+
+## 6. Claims that could be doubted or cause trouble in an interview
+
+- **"As my supervisor once did for me" (European labs).** Dr Zaheer was at MBZUAI in Abu Dhabi, not in Europe. A reader will take this as saying the supervisor placed the applicant in a European lab. The replacement in section 5 fixes it.
+- **Mahalanobis and the AUROC attribution.** Even after the fix, expect "How much did the FFT stream contribute?" The honest answer is that there was no ablation. The applicant should say that directly and explain how they would test it.
+- **"Coarse blocks" versus pixel AUROC 0.952.** An interviewer may say 0.952 is respectable and ask why the applicant calls the map coarse. Be ready to explain that pixel AUROC is forgiving of blurry boundaries, that region-based metrics such as AUPRO are stricter, and why upsampling patch scores doesn't add real detail.
+- **"Most unlearning methods treat a forgotten class as isolated."** This is a sweeping claim about a whole literature. A safer version is "I wanted to know whether forgetting a class in one domain would stay in that domain." (16 words, +1).
+- **"With NegGrad, a standard method without our loss."** "Our loss" doesn't appear in the facts I was given. If the paper proposes a loss, this is fine. If it doesn't, remove "without our loss". Also, "pointing to the shared backbone" is slightly stronger than "suggesting", which is what the result supports.
+- **The distillation idea.** Expect "What exactly would the teacher output, and how would the student be supervised to notice absence?" The applicant should be able to name FiT3D, say what it evaluated (depth, normals, correspondence), and explain why missing-part detection is a different target.
+- **Csaba Benedek's group.** The claim matches the programme facts, but an interviewer from Budapest may ask which paper. Read one properly before the interview.
+- **Overlapping jobs.** The CV shows Bytecorp (to Nov 2026) and Wavetec (from Aug 2026) at the same time. That isn't a problem, but have a one-sentence explanation ready.
+
+## 7. Does each paragraph earn its place?
+
+- **Paragraph 1 (heatmap):** yes.
+- **Paragraph 2 (FFT):** yes. It is the letter's only signal-processing evidence, so it matters a lot under the 70% criterion.
+- **Paragraph 3 (Bytecorp):** yes, but it is under-used. Dropping to 3 FPS and losing fast walkers is a temporal sampling problem, which is signal processing. It is also the applicant's only multi-camera experience, and the letter never connects it to the Madrid course that teaches multi-camera video analysis (see section 8).
+- **Paragraph 4 (unlearning):** yes. It is the "inside the model" half and carries the strongest credential.
+- **Paragraphs 5 and 6 (3D failure, direction):** yes. These are the heart of the letter.
+- **Paragraph 7 (IPCVai):** yes, and it is the most important paragraph for FAQ point 2.
+- **Paragraph 8 (lab, peers):** only partly. Cut the two "Mine has already begun" sentences, as in Problem 2. Calling yourself ahead of your future classmates is the one moment where the tone could annoy a reader, and it repeats the paper mention.
+- **Paragraph 9 (Madrid, PhD, close):** yes. The Real Madrid line is the right amount of personality. One sentence is enough, so don't expand it.
+
+## 8. Other things I would change
+
+**Connect Bytecorp to Madrid.** If you take the suggestions above, together they save about 15 words, including the optional "rather than" trim. That leaves room for this. Replace "…which Vision for Multiple or Moving Cameras in Madrid teaches from calibration and epipolar geometry upwards." with "…which Vision for Multiple or Moving Cameras in Madrid teaches from calibration and epipolar geometry upwards, the same course that covers multi-camera video like the showroom feeds at Bytecorp." (+13). Count the final version yourself, because these edits interact.
+
+**Don't add more courses.** Explainable AI for Images (which fits "explain" in the first paragraph) and Acquisition, Reconstruction and Medical Imaging (which fits "how an image is formed") are both tempting. Naming four or five courses is exactly what weaker letters do. One well-argued course per semester is the right density. If you have room for only one addition, Basic Image Processing Algorithms is the one that matters.
+
+**Keep the closing line.** A pedant might note that the research goal has moved past sharper heatmaps to missing-part detection. Even so, the bookend is the most memorable thing in the letter, and it still points to the "before the model" theme. This is a matter of taste, and I would not touch it.
+
+**Leaving out the second paper was the right call.** A text-classification paper would dilute the vision story, and it is on the CV for anyone who looks.
+
+**Don't mention the maths grades in the letter.** Drawing attention to B+ grades would hurt more than help. If the applicant is shortlisted, the interview or motivation video is the place to show mathematical comfort, for example by explaining the Mahalanobis distance or the epipolar constraint clearly.
+
+Overall, this letter needs light surgery, not a rewrite. The risk now is over-editing it into something smoother and less personal.

@@ -1,0 +1,26 @@
+**Professional Project**
+Syed Ali Ahmed · M1 Artificial Intelligence, Université Paris-Saclay · France Excellence Eiffel Scholarship, 2027–28 intake
+
+**In brief.** Syed Ali Ahmed graduated cum laude in Artificial Intelligence from FAST-NUCES, Pakistan, in 2026, ranked 8th of 101. He is first author of a machine unlearning paper accepted at the U&ME workshop at ECCV 2026. He has built an industrial anomaly detection system, a multi-camera tracking pipeline in industry, and is co-authoring a survey of video anomaly detection with MBZUAI. He wants to study how vision models represent images, and to move into 3D vision.
+
+**Background**
+
+My interest in how images are represented began with a heatmap that was not sharp enough. In my final-year project, which I led in a team of three, our system could describe an industrial defect in a full sentence, but its heatmap could only locate it in coarse blocks, because the vision encoder split each image into a 16×16 grid of patches. I added a second stream that moved each patch into the frequency domain with the 2D Fast Fourier Transform. The full system reached an image-level AUROC of 0.967 on 13 MVTec AD categories, up from 0.915 for my baseline. The heatmap stayed just as coarse. It was the first time I treated an image as a signal, and it showed me how little I formally knew about it.
+
+At Bytecorp, I tracked people across three cameras in a car showroom. To fit six cameras on the same hardware, we sampled each stream at three frames per second. Someone walking quickly could move far enough between two frames to get a new identity, and I only found this out by watching. I had no way to predict how many frames we could drop.
+
+My first-author paper took me inside the model. We asked an energy-based model to forget tigers using only sketches from DomainNet. The tigers disappeared from photographs, paintings and clipart too. I repeated the experiment with NegGrad, a standard method without our loss, and it spread the same way, so the cause was the shared backbone. A sketch and a photograph have almost nothing in common at the pixel level, yet the model held them as one concept. The paper was accepted at the U&ME workshop at ECCV 2026.
+
+My most recent project was in 3D. Without any training, I matched DINOv2 patch features only against neighbours in 3D, using geometry from a frozen VGGT model, to detect defects on objects seen from many viewpoints. It did no better than unconstrained matching. Missing parts even scored below chance, because an absence leaves nothing to match. That result gave me the question I want to work on.
+
+**Why this programme**
+
+In each project, I learned just enough to solve the problem in front of me. I taught myself the Fourier transform from papers, and I ran every experiment for my paper on a borrowed laptop, without a lab. I now need the foundations underneath that work. The M1 Artificial Intelligence gives me two years instead of one, and that matters to me. The first year would give me statistical learning, deep learning and generative models properly, and the second year would let me specialise in vision before a research internship. The programme is also hosted by LISN, a research laboratory, which is what I have been missing. I would arrive with research experience that some classmates may not have yet, and I would be glad to help them read a paper, plan an experiment or keep going when one fails.
+
+**Why France**
+
+Paris-Saclay brings universities, engineering schools and research institutes together on one campus, and a large share of France's research in machine learning and computer vision happens around it. Programmes like the M2 Mathematics, Vision, Learning at ENS Paris-Saclay show how strong vision research is here. My long-term goal is a PhD in Europe in 3D vision, on whether a model built in 3D from images taken at different angles can teach a 2D network what it cannot see in a single image. Studying in France would put me inside the research community where I hope to do that PhD. I have learned some German and some Spanish on my own, and I would start French before arriving.
+
+**After the master's**
+
+I want to continue to a PhD in Europe and stay in research, in 3D vision and in how vision models represent what they see, and contribute to its research community.

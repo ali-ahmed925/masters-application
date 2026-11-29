@@ -1,0 +1,828 @@
+/home/owais/masters/ipcvai_letter/ADVICE_Anam_Shahzad.md
+/home/owais/masters/ipcvai_letter/drafts/P5.md
+/home/owais/masters/ipcvai_letter/STATUS.md
+i sent a connection request to anam girl too, she is recent winnder, like she won it previous year and is pakistani. I went without a note, so i think we should maybe first ask if she'd be willing to help as my case is genuine and im very motivated
+=====
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+<system-reminder>
+<tools-used-before-summary>Agent, Artifact, AskUserQuestion, Bash, Edit, ListAgents, Monitor, Read, SendMessage, Skill, SubagentHandback, ToolSearch, WebFetch, WebSearch, Write, mcp__claude_ai_Claude_Docs__batch, mcp__claude_ai_Claude_Docs__create, mcp__claude_ai_Claude_Docs__guide</tools-used-before-summary>
+</system-reminder>
+Summary:
+1. Primary Request and Intent:
+
+   **Ongoing work:** support Syed Ali Ahmed's IPCVai Erasmus Mundus motivation letter.
+   - This session (/home/owais/masters) owns the inter-paragraph architecture and the other scholarships.
+   - The writing session (/home/owais/masters/ipcvai_letter) owns per-paragraph writing.
+   - Ali writes first. I give scaffolds, and write prose only when he explicitly asks (he has asked several times for P3).
+   - Keep the text personal and first-person, with irregular sentence lengths but proper register, and no AI words.
+
+   **Requests this segment:**
+   - verify applicant statistics;
+   - lock P2;
+   - plan and draft P3 (Bytecorp);
+   - Reddit post and title;
+   - LinkedIn messages to Zhanbota and Anam;
+   - chances at EMAI, IMAGING and DEAI;
+   - explain links between paragraphs and the gap-payoff design;
+   - P4 (ECCV) structure;
+   - **latest:** evaluate whether his 3D anomaly-detection project (/home/owais/stereo-ad) should go in the CV and/or the motivation letter, and whether it fits the programme and the letter's narrative.
+
+2. Key Technical Concepts:
+
+   **IPCVai.**
+   - Deadline 2 Feb 2027; letter max 1,000 words.
+   - Scoring: 70% academic, 20% motivation, 10% references.
+   - ipcv.eu claims "over 1,600 applications" without a date. The older IPCV intakes had 318, 461 and 479 submitted. About 17–19 scholarships.
+   - 10% nationality cap across the whole project.
+
+   **Letter spine.** P1's question is "how it is processed and then represented".
+   - P2 + P3 = processed: FFT in space; 3 fps sampling in time.
+   - P4 = represented: ECCV.
+   - P5 pays off the gaps:
+     - P2 gap → PPKE Basic Image Processing Algorithms
+     - P3 gap → UAM Vision for Multiple or Moving Cameras / UBx limited-compute course
+     - P4 gap → UBx Explainable AI for Images + UAM DL for CV 2
+   - P7 echoes the heatmap.
+
+   **Bytecorp facts.**
+   - Car-showroom footage from 3 camera angles. Deployment needed 6 cameras, so each angle was duplicated to simulate 6 streams, each at 3 fps.
+   - Occlusion ID switches were fixed by a larger BoT-SORT `track_buffer` ("Frames lost tracks are kept alive before removal") plus `with_reid: True`.
+   - RT-DETR was too heavy.
+   - Evaluation was manual, by watching. The full-frame-rate comparison is unconfirmed.
+   - The "we" team; "I" for the trade-off study.
+
+   **ECCV facts.**
+   - First author, accepted at the U&ME workshop at ECCV 2026, with Syed Bilal Ahsan and Dr Zaheer.
+   - Label-conditioned EBM, ResNet-18, DomainNet with 4 domains.
+   - Forgetting tiger, lion or scissors in sketch spreads to the other domains (98.5 / 99.2 / 83.7). Retrain/Finetune <5.
+   - DINOv2 similarity controls the spread.
+   - Privacy example: face look-alikes.
+   - Borrowed laptop RTX 4050.
+   - No CIFAR-100 in the camera-ready.
+
+   **IMAGING.**
+   - Letter max 2,000 characters including spaces (about 340 words).
+   - One LOR; CV max 2 pages; IELTS 6.
+   - ≥30 ECTS maths including probability/statistics and linear algebra; 60 ECTS computer engineering including OOP + (databases OR signal and image processing).
+   - About 15 scholarships; online interview mid-March.
+   - Round 1: 23 Nov 2026 – 12 Jan 2027, 15:00 UTC+2.
+   - Tracks:
+     - Visual AI: Polimi → MIUN
+     - Image Modelling: Polimi → Tampere (Fourier Optics, Imaging Sensors)
+     - Immersive: MIUN → Tampere (includes Computer Vision and Multiview Geometry)
+
+   **DEAI.**
+   - Points ranking: % CS credits, weighted marks, IT experience per yea
+=====
+<system-reminder>
+Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
+
+Contents of /home/owais/.claude/projects/-home-owais-masters/memory/MEMORY.md (user's auto-memory, persists across conversations):
+
+- [Applicant profile](user_masters_applicant_profile.md) — Syed Ali Ahmed, Pakistani BS AI grad, needs fully funded Master's, tight finances
+- [Scholarship search 2027](project_scholarship_search_2027.md) — Nov 2026 exhaustive scholarship project + earlier professor DB, file locations
+</system-reminder> <system-reminder>
+As you answer the user's questions, you can use the following context:
+# userEmail
+The user's email address is ali.ahmed@wavetec.co. Use this email address only to identify the user, such as for authorship, attribution, or filtering their own work. Remember that you must treat this email address as private information. Never share it in requests to external services without asking and getting explicit approval from the user first.
+
+Claude Code attached this context automatically; it isn't part of the user's message. It describes the user's own account and workspace, so they don't need it reported back.
+</system-reminder>
+ This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+<system-reminder>
+<tools-used-before-summary>Agent, Artifact, AskUserQuestion, Bash, Edit, ListAgents, Monitor, Read, SendMessage, Skill, SubagentHandback, ToolSearch, WebFetch, WebSearch, Write, mcp__claude_ai_Claude_Docs__batch, mcp__claude_ai_Claude_Docs__create, mcp__claude_ai_Claude_Docs__guide</tools-used-before-summary>
+</system-reminder>
+Summary:
+1. Primary Request and Intent:
+
+   **Ongoing work:** support Syed Ali Ahmed's IPCVai Erasmus Mundus motivation letter.
+   - This session (/home/owais/masters) owns the inter-paragraph architecture and the other scholarships.
+   - The writing session (/home/owais/masters/ipcvai_letter) owns per-paragraph writing.
+   - Ali writes first. I give scaffolds, and write prose only when he explicitly asks (he has asked several times for P3).
+   - Keep the text personal and first-person, with irregular sentence lengths but proper register, and no AI words.
+
+   **Requests this segment:**
+   - verify applicant statistics;
+   - lock P2;
+   - plan and draft P3 (Bytecorp);
+   - Reddit post and title;
+   - LinkedIn messages to Zhanbota and Anam;
+   - chances at EMAI, IMAGING and DEAI;
+   - explain links between paragraphs and the gap-payoff design;
+   - P4 (ECCV) structure;
+   - **latest:** evaluate whether his 3D anomaly-detection project (/home/owais/stereo-ad) should go in the CV and/or the motivation letter, and whether it fits the programme and the letter's narrative.
+
+2. Key Technical Concepts:
+
+   **IPCVai.**
+   - Deadline 2 Feb 2027; letter max 1,000 words.
+   - Scoring: 70% academic, 20% motivation, 10% references.
+   - ipcv.eu claims "over 1,600 applications" without a date. The older IPCV intakes had 318, 461 and 479 submitted. About 17–19 scholarships.
+   - 10% nationality cap across the whole project.
+
+   **Letter spine.** P1's question is "how it is processed and then represented".
+   - P2 + P3 = processed: FFT in space; 3 fps sampling in time.
+   - P4 = represented: ECCV.
+   - P5 pays off the gaps:
+     - P2 gap → PPKE Basic Image Processing Algorithms
+     - P3 gap → UAM Vision for Multiple or Moving Cameras / UBx limited-compute course
+     - P4 gap → UBx Explainable AI for Images + UAM DL for CV 2
+   - P7 echoes the heatmap.
+
+   **Bytecorp facts.**
+   - Car-showroom footage from 3 camera angles. Deployment needed 6 cameras, so each angle was duplicated to simulate 6 streams, each at 3 fps.
+   - Occlusion ID switches were fixed by a larger BoT-SORT `track_buffer` ("Frames lost tracks are kept alive before removal") plus `with_reid: True`.
+   - RT-DETR w
+=====
+
+
+<pasted_content id="ee8d">
+Thank you for connecting, Anam.
+
+A little about me: I graduated in BS Artificial Intelligence from FAST-NUCES Karachi this year, and most of my work is in computer vision. My first-author paper on machine unlearning was accepted at an ECCV 2026 workshop (proceedings), and my final year project was on industrial anomaly detection using vision-language models. I'm applying to IPCVai for the 2027 intake.
+
+Seeing a Pakistani in the programme made it feel much more within reach, so I wanted to ask you a few things:
+
+1. What do you think made your application stand out?
+2. What did you focus on in your motivation letter?
+3. Is there anything you wish you had known before applying, about the process or about life in the programme?
+4. My grades in the core AI and CV courses are strong (A+ in Computer Vision and Programming for AI), but my maths grades are more mixed: A in Differential Equations, A- in Calculus, and B+ in Linear Algebra and in Probability & Statistics. From your experience, how much do maths grades seem to matter compared with research and projects?
+
+If you're comfortable sharing your CV or motivation letter as a reference, it would help me a lot, though I completely understand if you'd rather not. I'm also happy to send you my CV if you'd be willing to take a quick look.
+
+Even a short reply whenever you have time would mean a lot. JazakAllah.
+
+Today
+Anam Shahzad sent the following messages at 4:44 AM
+View Anam’s profileAnam Shahzad
+Anam Shahzad   4:44 AM
+Hi! Thank you for reaching out, and congratulations on the ECCV workshop paper. That's a big achievement for a fresh graduate! Your profile already sounds like a great fit for IPCVAI.
+
+1. I think what helped me most was a consistent story. My CV, motivation letter and recommendation letters all pointed to the same goal, so the committee could clearly see where I was coming from and where I wanted to go.
+
+2. In my motivation letter, I focused on being specific about my long-term goal and connecting my background to it. Looking back, I'd have named more specific modules and partner universities, so I'd definitely recommend doing that.
+
+3. As for life in the program, the first semester is very foundation-heavy, with a lot of maths and image processing theory, so it's worth refreshing your basics before you start. But even if you don't, its totally fine.
+
+4. Grades are looked at as part of your whole profile, and your CV grades are excellent. B+ in Linear Algebra and Probability is not a weakness, especially with a first-author ECCV workshop paper. Your research will speak much louder than one or two B+
+ grades.
+
+I've posted templates of my documents, you can check my recent posts.
+
+Feel free to send your CV, and I'll take a quick look when I get some time. Best of luck!
+
+Seen by Anam Shahzad at 4:44 AM.
+Reply to conversation with “👍”
+👍
+Reply to conversation with “Thanks”
+Thanks
+Reply to conversation with “Okay”
+Okay
+</pasted_content id="ee8d">
+
+this is probably the best response I have received, we need to thank her alot, the specific module and partneer university thing was surely a very useful tip. we will send our CV and motivation letter to her for a quick review but once I am done with my motivation lette, we can be a little friednly here by telling her that I want it to be super perfect so I have spent a week or so on it and it is still incomplete. I will complete it asap and share it with her, thanks again for responding, most people dont.
+=====
+
+
+<pasted_content id="ee8d">
+1. Probably my background and the interview performance. 
+2. My academic and professional background + my long term goal. And how IPCVAI can help me accomplish that goal. 
+3. Yeah, I would contact previous ipcvai scholars and ask for their feedback. I didn’t do it in my time. 
+4. Having good grades in relevant courses definitely gives you a chance to be selected for interview. Your whole academic and professional journeys carry 70% marks in the selection process, 20% for motivation letter, 10% for recommendations letter if I am not mistaken. Check the selection process in the ipcvai website.
+</pasted_content id="ee8d">
+
+I have received response from another person and one thing that I think consistently is that all of them are mentioning about the long-term goal and how IPCE helps us achieve it. Currently our response is more like bits and pieces. We are saying that we know the IPCE but we're justifying it using one example from our past experiences. But we haven't mentioned how it can also help us with our future goals, as I already told you that we need to add something about future in this paragraph as well. Future goals can be a separate paragraph, but one or two lines about how IPCE can help us in that can be great. And I'm saying now the second response talking about long-term goal. I think Anam's response also talked about long-term goals. Correct me if I'm wrong. And this is Sabir's response, and he's also mentioning long-term goal. Also, we need to thank him about this, and we can also we should tell him that we've already gone through the breakdown as well. One thing that we can ask him if he'd be willing to take a quick look at the CV and motivation letter and tell us where to improve. A quick response would even be great. If he could only skim past it and give us an opinion or two, then that would be great.
+=====
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+<system-reminder>
+<tools-used-before-summary>Agent, Artifact, AskUserQuestion, Bash, Edit, ListAgents, Monitor, Read, SendMessage, Skill, SubagentHandback, TaskStop, ToolSearch, WebFetch, WebSearch, Write, mcp__claude_ai_Claude_Docs__batch, mcp__claude_ai_Claude_Docs__create, mcp__claude_ai_Claude_Docs__guide</tools-used-before-summary>
+</system-reminder>
+Summary:
+1. Primary Request and Intent
+
+**Ongoing project.** Support Syed Ali Ahmed's IPCVai Erasmus Mundus motivation letter (deadline 2 Feb 2027 noon Paris; maximum 1,000 words).
+- This session started as the architecture/other-scholarships session, but in this segment Ali repeatedly asked me to write and refine paragraphs directly (P4, P5, P6).
+- Requests this segment:
+  - verdict on the stereo-ad 3D project;
+  - design and writing of P4, P5 and P6 with many revisions;
+  - evaluating pasted GPT critiques;
+  - the Reddit post;
+  - LinkedIn/Slack replies to IPCV scholars (Anam Shahzad, Sabir, Syed Talal Wasim);
+  - listing other AI/ML EMJMs;
+  - saving Talal Wasim's advice to an MD file and auditing the letter against it;
+  - applying the fixes;
+  - trimming the whole letter under 1,000 words while showing every cut;
+  - finally: "give writeup", i.e. present the full final letter.
+
+**Ali's style rules.**
+- Text must sound human, personal and first person, yet technical.
+- Irregular sentence lengths.
+- No AI vocabulary, no em dashes, avoid colons/triads/"X, not Y" closers.
+- British spelling.
+- Don't repeat earlier paragraphs.
+- Accuracy over impressiveness.
+- He wants critical feedback and wants GPT feedback evaluated on its merits.
+
+**Rejected cuts.** Ali rejects certain trims; do not re-propose them:
+- P1 "I noticed this limitation during…" → "It came from"
+- cutting P2 "The initial idea was fairly simple."
+- P2 "up from 0.915 for my starting baseline"
+- the full P4 credit-sentence restructure
+- removing the P3 bridge "Before Bytecorp, I had only used static images…"
+- removing Pollefeys/Cremers
+- removing "Madrid is personal."
+- the ARMI clause shortening
+- the P2 "I read" cut
+- the Madrid reorder
+
+**Privacy.** Never put finances in the letter. The user's email must not be shared with external services.
+
+2. Key Technical Concepts
+
+**Letter spine.**
+- P1's question: "how it is processed and then represented".
+- P2 = FFT, processing in space. P3 = 3 fps sampling, processing in time. P4 = representation (ECCV). P5 = why IPCVai (two needs: training in the whole chain plus a research group; courses at all three universities). P6 = commitment, 3D goal, readiness, mobility, Madrid, heatmap echo.
+
+**ECCV paper.**
+- Label-conditioned EBM, ResNet-18 backbone (NOT CLIP), DomainNet with 4 domains.
+- Sketch-only tiger forgetting spreads to the other domains. The NegGrad control (no propagation term) also spreads, so the cause is the shared backbone ("not solely an effect of our objective").
+- The DINOv2-weighted propagation term controls the spread.
+- Table 4 varies trainable layers.
+- Reported cross-domain numbers include the propagation term.
+
+**Benois-Pineau paper** (verified). Zhukov, Benois-Pineau, Giot, arXiv 2212.01222 (AAIML 2023).
+- Explainers: Grad-CAM, FEM, MLFEM (FEM applied to the output of each residual block, 16 maps fused).
+- ResNet50 trained on SALICON.
+- PCC/SIM against gaze fixation density maps (mouse-click gaze).
+- A no-reference Lipschitz stability metric agrees with them.
+- FEM was the best explainer.
+
+**Kalman/BoT-SORT.**
+- A constant-velocity KF predicts boxes; IoU plus ReID matching.
+- At low fps, prediction drift on motion changes breaks IDs.
+- Letter wording: "estimate the frame rate from people's speed".
+
+**IPCVai courses** (verified on ipcv.eu 22 Nov 2026; intake unstated).
+- Basic Image Processing Algorithms, Multimodal Sensor Fusion and Navigation, Introduction to Tutored Research and Development (PPKE,
+=====
+<system-reminder>
+Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
+
+Contents of /home/owais/.claude/projects/-home-owais-masters/memory/MEMORY.md (user's auto-memory, persists across conversations):
+
+- [Applicant profile](user_masters_applicant_profile.md) — Syed Ali Ahmed, Pakistani BS AI grad, needs fully funded Master's, tight finances
+- [Scholarship search 2027](project_scholarship_search_2027.md) — Nov 2026 exhaustive scholarship project + earlier professor DB, file locations
+</system-reminder> <system-reminder>
+As you answer the user's questions, you can use the following context:
+# userEmail
+The user's email address is ali.ahmed@wavetec.co. Use this email address only to identify the user, such as for authorship, attribution, or filtering their own work. Remember that you must treat this email address as private information. Never share it in requests to external services without asking and getting explicit approval from the user first.
+
+Claude Code attached this context automatically; it isn't part of the user's message. It describes the user's own account and workspace, so they don't need it reported back.
+</system-reminder>
+ This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+<system-reminder>
+<tools-used-before-summary>Agent, Artifact, AskUserQuestion, Bash, Edit, ListAgents, Monitor, Read, SendMessage, Skill, SubagentHandback, TaskStop, ToolSearch, WebFetch, WebSearch, Write, mcp__claude_ai_Claude_Docs__batch, mcp__claude_ai_Claude_Docs__create, mcp__claude_ai_Claude_Docs__guide</tools-used-before-summary>
+</system-reminder>
+Summary:
+1. Primary Request and Intent
+
+**Ongoing project.** Support Syed Ali Ahmed's IPCVai Erasmus Mundus motivation letter (deadline 2 Feb 2027 noon Paris; maximum 1,000 words).
+- This session started as the architecture/other-scholarships session, but in this segment Ali repeatedly asked me to write and refine paragraphs directly (P4, P5, P6).
+- Requests this segment:
+  - verdict on the stereo-ad 3D project;
+  - design and writing of P4, P5 and P6 with many revisions;
+  - evaluating pasted GPT critiques;
+  - the Reddit post;
+  - LinkedIn/Slack replies to IPCV scholars (Anam Shahzad, Sabir, Syed Talal Wasim);
+  - listing other AI/ML EMJMs;
+  - saving Talal Wasim's advice to an MD file and auditing the letter against it;
+  - applying the fixes;
+  - trimming the whole letter under 1,000 words while showing every cut;
+  - finally: "give writeup", i.e. present the full final letter.
+
+**Ali's style rules.**
+- Text must sound human, personal and first person, yet technical.
+- Irregular sentence lengths.
+- No AI vocabulary, no em dashes, avoid colons/triads/"X, not Y" closers.
+- British spelling.
+- Don't repeat earlier paragraphs.
+- Accuracy over impressiveness.
+- He wants critical feedback and wants GPT feedback evaluated on its merits.
+
+**Rejected cuts.** Ali rejects certain trims; do not re-propose them:
+- P1 "I noticed this limitation during…" → "It came from"
+- cutting P2 "The initial idea was fairly simple."
+- P2 "up from 0.915 for my starting baseline"
+- the full P4 credit-sentence restructure
+- removing the P3 bridge "Before Bytecorp, I had only used static images…"
+- removing Pollefeys/Cremers
+- removing "Madrid is personal."
+- the ARMI clause shortening
+- the P2 "I read" cut
+- the Madrid reorder
+
+**Privacy.** Never put finances in the letter. The user's email must not be shared with external services.
+
+2. Key Technical Concepts
+
+**Letter spine.**
+- P1's question: "how it is processed and then represented".
+- P2 = FFT, processing in space. P3 = 3 fps sampling, processing in time. P4 = representation (ECCV). P5 = why IPCVai (two needs: training in the whole chain plus a research group; courses at all three universities). P6 = commitment, 3D goal, re
+=====
+
+
+<pasted_content id="ee8d">
+Friday
+Ali Ahmed sent the following message at 5:54 PM
+View Ali’s profileAli Ahmed
+Ali Ahmed   5:54 PM
+Thank you for connecting, Anam.
+
+A little about me: I graduated in BS Artificial Intelligence from FAST-NUCES Karachi this year, and most of my work is in computer vision. My first-author paper on machine unlearning was accepted at an ECCV 2026 workshop (proceedings), and my final year project was on industrial anomaly detection using vision-language models. I'm applying to IPCVai for the 2027 intake.
+
+Seeing a Pakistani in the programme made it feel much more within reach, so I wanted to ask you a few things:
+
+1. What do you think made your application stand out?
+2. What did you focus on in your motivation letter?
+3. Is there anything you wish you had known before applying, about the process or about life in the programme?
+4. My grades in the core AI and CV courses are strong (A+ in Computer Vision and Programming for AI), but my maths grades are more mixed: A in Differential Equations, A- in Calculus, and B+ in Linear Algebra and in Probability & Statistics. From your experience, how much do maths grades seem to matter compared with research and projects?
+
+If you're comfortable sharing your CV or motivation letter as a reference, it would help me a lot, though I completely understand if you'd rather not. I'm also happy to send you my CV if you'd be willing to take a quick look.
+
+Even a short reply whenever you have time would mean a lot. JazakAllah.
+
+Sunday
+Anam Shahzad sent the following message at 4:44 AM
+View Anam’s profileAnam Shahzad
+Anam Shahzad   4:44 AM
+Hi! Thank you for reaching out, and congratulations on the ECCV workshop paper. That's a big achievement for a fresh graduate! Your profile already sounds like a great fit for IPCVAI.
+
+1. I think what helped me most was a consistent story. My CV, motivation letter and recommendation letters all pointed to the same goal, so the committee could clearly see where I was coming from and where I wanted to go.
+
+2. In my motivation letter, I focused on being specific about my long-term goal and connecting my background to it. Looking back, I'd have named more specific modules and partner universities, so I'd definitely recommend doing that.
+
+3. As for life in the program, the first semester is very foundation-heavy, with a lot of maths and image processing theory, so it's worth refreshing your basics before you start. But even if you don't, its totally fine.
+
+4. Grades are looked at as part of your whole profile, and your CV grades are excellent. B+ in Linear Algebra and Probability is not a weakness, especially with a first-author ECCV workshop paper. Your research will speak much louder than one or two B+
+ grades.
+
+I've posted templates of my documents, you can check my recent posts.
+
+Feel free to send your CV, and I'll take a quick look when I get some time. Best of luck!
+
+Ali Ahmed sent the following messages at 9:39 AM
+View Ali’s profileAli Ahmed
+Ali Ahmed   9:39 AM
+👏
+👍
+😊
+
+
+
+Thank you so much, Anam Api, this really helped. I hadn't thought enough about naming specific modules and partner universities, and I'm already working that into my letter. I'll go through your posts as well.
+
+I've been working on my motivation letter for about a week now, because I want it to be as good as I can make it, and it's still not finished. Once it's done, I'll send it to you along with my CV, if that's okay.
+
+Thanks again for taking the time to reply. Most people don't, so it really means a lot. JazakAllah!
+</pasted_content id="ee8d">
+
+anam is online lets send to her first, she gave thumbs on our last message
+=====
+
+
+<pasted_content id="ee8d">
+Izel Avila  6:10 AM
+Hii, first off before anything have you checked Anam's post about the IPCVAI? https://www.linkedin.com/posts/anam-shahzad-khan_erasmusmundus-ipcvai-scholarshipguide-activity-7501987582554292224-tNEq I think it's a great starting point. Especially because she comes from your country and if you are applying most likely you will be competing with people from your country (she also posted her erasmus motivation letter). In my case I will answer before the end of this week and I could review one thing you might need. :)
+
+1. I think it was the mix of the structure and concrete motivation letter, the GPA, research experience and a bit of work experience. 
+
+2. I focused on them why I liked the program itself not just the topics "I like Computer Vision and AI", how it aligned with my background and why I wanted to be in program for my professional goals.
+
+3. I would have liked to know that it wasn't 2 years to do the master's thesis just 1 semester jajaja. Everything is pretty fast as well and that you should upload the application like not last minute
+
+4. Nice, I think it's the overall grade that matters not just math but it's not everything, it's like a nice to have. If you enter the program having prior knowledge it can favorable
+
+👏
+👍
+😊
+
+View Anam Shahzad’s  graphic link
+Anam ShahzadAnam Shahzad
+   • 1stVerified • 1st
+Erasmus Mundus Fully Funded Scholar @ IPCVAI | Data Engineer | Computer Engineering Gold Medalist | Marketing Lead @ Notion PakistanErasmus Mundus Fully Funded Scholar @ IPCVAI | Data Engineer | Computer Engineering Gold Medalist | Marketing Lead @ Notion Pakistan
+2mo •  2 months ago • Visible to anyone on or off LinkedIn
+My inbox has been flooded lately with messages about the Erasmus Mundus scholarship, and honestly, I get it.
+
+When I was sitting where you are now, I was utterly lost. I only made it through because a previous scholar (Thanks Munim Shafi) took the time to guide me through the chaos. I’d love to answer every single DM personally, but between settling into Europe, starting classes, and getting my life organized here, my time is pretty tight right now.
+
+So instead of leaving anyone hanging, I put together answers to the exact questions popping up in my messages every day:
+
+1. "Does CGPA matter?"
+Yes, but it’s not the whole story. While a high CGPA definitely helps, selection committees look at your entire profile holistically. Relevant work experience, strong technical projects, solid recommendation letters, and a sharp motivation letter can easily balance out a average GPA. Community experience is a big plus point! Don't self-reject over a number.
+
+2. "Do I need research papers to stand a chance?"
+No. I used to think Erasmus was reserved for people with endless publication lists. What actually matters is showing a clear connection between what you’ve done, what the program offers, and where you want to go. Show them execution, practical skills, and problem-solving. 
+
+3. Finding & Applying to Programs
+- The Catalogue: Search the official Erasmus Mundus Catalogue. Filter by your field and pick 2-3 programs that actually align with your goals. Tailor your motivation letter according to the program and its curriculum.
+- Timeline: Applications generally open around September and close December-January. Results date can vary, mine came around Mid March.
+- The Checklist: Passport, Transcripts, degree, English test (IELTS/TOEFL), 2 recommendation letters, a Europass CV, and your motivation letter.
+
+4. Structuring a Winning Motivation Letter
+Ditch the generic openings like "I have always been passionate about tech." Keep it structured:
+- Intro: Who you are and why this specific consortium makes sense for you.
+Background: Your best technical projects, tools, or industry experience.
+- Mobility Track: Why these specific partner universities ?
+- Future: How this degree directly connects to your career goals. What gap you want to resolve.
+
+5. Interviews & Videos
+If a v
+=====
+Helloo, yes yes, I did go throught Anam Api's (Api means elder sister in our culture :) ) published templates. They were very helpful and I have tailored my docs just around those tips. I have talked to her as well and she has offered to help me with review of my CV. I just wanted to reach out to some more people to get a pool of opinions, so reached out to you as well. Yes, I went through the cirriculum and its just one semester for thesis, its kinda unfair though. Last minute application noted. 
+
+I would want u to review my letter
+i am trying to be friendly just like her
+jajaja and :), she was friendly so we should keep same energy i think
+=====
+
+
+<pasted_content id="ee8d">
+Anam Shahzad 
+1st degree connection
+· 1st
+Erasmus Mundus Fully Funded Scholar @ IPCVAI | Data Engineer | Computer Engineering Gold Medalist | Marketing Lead @ Notion Pakistan
+Friday
+Ali Ahmed sent the following message at 5:54 PM
+View Ali’s profileAli Ahmed
+Ali Ahmed   5:54 PM
+Thank you for connecting, Anam.
+
+A little about me: I graduated in BS Artificial Intelligence from FAST-NUCES Karachi this year, and most of my work is in computer vision. My first-author paper on machine unlearning was accepted at an ECCV 2026 workshop (proceedings), and my final year project was on industrial anomaly detection using vision-language models. I'm applying to IPCVai for the 2027 intake.
+
+Seeing a Pakistani in the programme made it feel much more within reach, so I wanted to ask you a few things:
+
+1. What do you think made your application stand out?
+2. What did you focus on in your motivation letter?
+3. Is there anything you wish you had known before applying, about the process or about life in the programme?
+4. My grades in the core AI and CV courses are strong (A+ in Computer Vision and Programming for AI), but my maths grades are more mixed: A in Differential Equations, A- in Calculus, and B+ in Linear Algebra and in Probability & Statistics. From your experience, how much do maths grades seem to matter compared with research and projects?
+
+If you're comfortable sharing your CV or motivation letter as a reference, it would help me a lot, though I completely understand if you'd rather not. I'm also happy to send you my CV if you'd be willing to take a quick look.
+
+Even a short reply whenever you have time would mean a lot. JazakAllah.
+
+Sunday
+Anam Shahzad sent the following message at 4:44 AM
+View Anam’s profileAnam Shahzad
+Anam Shahzad   4:44 AM
+Hi! Thank you for reaching out, and congratulations on the ECCV workshop paper. That's a big achievement for a fresh graduate! Your profile already sounds like a great fit for IPCVAI.
+
+1. I think what helped me most was a consistent story. My CV, motivation letter and recommendation letters all pointed to the same goal, so the committee could clearly see where I was coming from and where I wanted to go.
+
+2. In my motivation letter, I focused on being specific about my long-term goal and connecting my background to it. Looking back, I'd have named more specific modules and partner universities, so I'd definitely recommend doing that.
+
+3. As for life in the program, the first semester is very foundation-heavy, with a lot of maths and image processing theory, so it's worth refreshing your basics before you start. But even if you don't, its totally fine.
+
+4. Grades are looked at as part of your whole profile, and your CV grades are excellent. B+ in Linear Algebra and Probability is not a weakness, especially with a first-author ECCV workshop paper. Your research will speak much louder than one or two B+
+ grades.
+
+I've posted templates of my documents, you can check my recent posts.
+
+Feel free to send your CV, and I'll take a quick look when I get some time. Best of luck!
+
+Ali Ahmed sent the following messages at 9:39 AM
+View Ali’s profileAli Ahmed
+Ali Ahmed   9:39 AM
+Thank you so much, Anam Api, this really helped. I hadn't thought enough about naming specific modules and partner universities, and I'm already working that into my letter. I'll go through your posts as well.
+
+I've been working on my motivation letter for about a week now, because I want it to be as good as I can make it, and it's still not finished. Once it's done, I'll send it to you along with my CV, if that's okay.
+
+Thanks again for taking the time to reply. Most people don't, so it really means a lot. JazakAllah!
+
+
+React with
+👍
+1
+
+Today
+View Ali’s profileAli Ahmed
+Ali Ahmed   2:00 AM
+Assalam o Alaikum Anam Api, hope you're doing well!
+
+As promised, here are my CV and motivation letter for IPCVai. I took your advice and named specific modules and research groups at all three universities, and tried to k
+=====
+Is there any 3D projects or courses in in this program, so we can probably like reuse the 3D thing of Erasmus, and and for the why France in specific, so we can probably write about the same thing as we wrote for Madrid, that we had been following you can say Paris Saint-Germain for quite some time now, and it's not quite some time actually. We'll say that we've been following it since we were 5. But I don't think we should go with that story, because I really don't know much about Paris Saint-Germain, though I watch it and I really like how PSG plays football recently, what they did in UCL, to Champions League. So I do follow them, but they're not like my go-to team. So still, honestly I do not have a clear question of why France in particular, but maybe we can like figure something out for that. And also we remember the tip from Hanam, which was about mentioning the 3D project in the beginning, so that when we talk about 3D in long-term goal, it doesn't come as a very sudden thing. So we need to make sure of that as well. Additionally, if this project is very AI oriented, you would have to a little bit hold back on the CV thing. That's just my personal idea. You can disagree with it as well. So we can maybe like show the ML side as well, which is the cross which is the CGCL work that we did. So we can probably like show that too as well, because that was a research as well. So we've got like 2 research contributions here in the letter, and that will make it even more strong that this person has done 2 researches. And we have to convey that in a story and in a very personalized voice. Like we did in the Erasmus one, there shouldn't be any regular too many regular sentences, too many AI voice coming out. It should be more like a person saying that he has spent a lot of effort, he's done a lot of effort in the CVML field, and now it's the right time that he is applying and he's found the right course for it as well. So that should echo through the whole letter. I think we are not going to change much of the Erasmus letter, only the 3D thing can be added, and potentially CGCL can be added as well in here. And we can probably do these changes, and it will be good. As for why France in particular, maybe you can think of a good reason for me. You have known me personally so far, so maybe you can pull some information out of me of why I love France. Football is one reason. I love seeing Paris Saint-Germain play. And I would really love to explore the you can say the the culture of France in particular, football. That's something close to me. But I don't think it really comes as a very strong reason of why France. So yeah,
+=====
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+<system-reminder>
+<tools-used-before-summary>Agent, Artifact, AskUserQuestion, Bash, Edit, ListAgents, Monitor, Read, SendMessage, Skill, SubagentHandback, TaskStop, ToolSearch, WebFetch, WebSearch, Write, mcp__claude_ai_Claude_Docs__batch, mcp__claude_ai_Claude_Docs__create, mcp__claude_ai_Claude_Docs__guide</tools-used-before-summary>
+</system-reminder>
+Summary:
+1. Primary Request and Intent:
+
+**Ongoing project.** Support Syed Ali Ahmed's master's scholarship applications.
+
+**IPCVai Erasmus Mundus letter** (deadline 2 Feb 2027 noon Paris; maximum 1,000 words).
+- Locked at v4, 999 words.
+- A further revision, v5, is staged but not yet applied. It adds:
+  - the 3D VGGT project to P5;
+  - an explicit "IPCVai would give me…" sentence;
+  - Anam's fixes;
+  - removal of Pollefeys and Cremers.
+
+**Europass CV.**
+- Done: 2 pages, T4.
+- Copies are in final_documents/ and ~/Downloads.
+
+**Paris-Saclay Eiffel preselection** for the M1 Artificial Intelligence.
+- The internal deadline is **26 Nov 2026 (today)**.
+- Procedure: contact the coordinator, Nona Naderi, through the contact form and email ai.master-informatique@universite-paris-saclay.fr, cc international.scholarship@universite-paris-saclay.fr.
+- Attach: passport, CV, degree, transcript, ranking certificate (the user has it) and the professional project (1–2 pages: background, choice of programme, choice of France).
+- The user wants a strong, personal, story-driven letter in the same voice as the IPCVai letter. It should:
+  - move from naive beginner to researcher;
+  - show two publications;
+  - be France-specific and Paris-Saclay-specific, passing the "swap test";
+  - name professors or labs;
+  - say what he brings to the cohort;
+  - avoid filler and AI-sounding text.
+
+**Latest question.** Should the Bytecorp paragraph be removed from the Paris-Saclay professional project?
+
+**Style rules (Ali's).**
+- Human and personal, yet technical.
+- Irregular sentence lengths.
+- No AI vocabulary, no em dashes, no colons in the body, no triads, no "X, not Y" endings.
+- British spelling.
+- Accuracy over impressiveness.
+- Keep replies simple; don't be "nosy"; drafts should not sound AI-written.
+
+**Privacy and safety.**
+- Never put finances in the letters.
+- Never share the user's email address (ali.ahmed@wavetec.co) with external services.
+- Never mention citizenship or settling in France in any application.
+
+**Standing rule (saved to memory).**
+- Do NOT regenerate or overwrite PDFs after every edit.
+- Edit the .md and show the text in chat.
+- Only produce or replace the PDF when the user says the version is locked ("lock it").
+
+2. Key Technical Concepts:
+
+**Ali's research (facts to keep accurate).**
+- Final-year project, SPADE:
+  - Mahalanobis plus a 2D-FFT patch stream;
+  - 0.967 image AUROC vs 0.915 baseline, on 13 MVTec AD categories;
+  - pixel AUROC 0.952.
+- ECCV 2026 U&ME workshop paper (first author):
+  - energy-based model unlearning on DomainNet; forgetting tiger sketches spreads to the other domains;
+  - the NegGrad control shows the shared backbone is the cause;
+  - up to 99% cross-domain forgetting error;
+  - CIFAR-10: 100% forgetting at 98.5% utility;
+  - the propagation term is DINOv2-weighted.
+- CGCL paper (first author, with Malaika Raza, Muhammad Shoaib Siddiqui and Muhammad Rafi; under review at IEEE OJCS):
+  - EMSCAD dataset; 99.2% accuracy and 98.7% F1;
+  - the ablation has 5 variants including CGCL; CGCL has the best recall (0.997) and PR-AUC (0.981);
+  - CE_CenterLoss was best on accuracy, F1 and MCC.
+- 3D project, stereo-ad / padgeo (11 Oct 2026, one day, unpublished):
+  - training-free; DINOv2 patch nearest-neighbour matching restricted to 3D neighbours from frozen VGGT-1B;
+  - MAD-Sim, 3 classes × 3 seeds;
+  - image AUROC −2.5 ± 0.8 vs global matching;
+  - missing parts (55% of defects) stayed below chance at 45–49%.
+- Sur
+=====
+<system-reminder>
+Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
+
+Contents of /home/owais/.claude/projects/-home-owais-masters/memory/MEMORY.md (user's auto-memory, persists across conversations):
+
+- [Applicant profile](user_masters_applicant_profile.md) — Syed Ali Ahmed, Pakistani BS AI grad, needs fully funded Master's, tight finances
+- [Scholarship search 2027](project_scholarship_search_2027.md) — Nov 2026 exhaustive scholarship project + earlier professor DB, file locations
+- [PDF only when locked](feedback_pdf_only_when_locked.md) — don't regenerate PDFs on every edit; text drafts until Ali says lock
+</system-reminder> <system-reminder>
+As you answer the user's questions, you can use the following context:
+# userEmail
+The user's email address is ali.ahmed@wavetec.co. Use this email address only to identify the user, such as for authorship, attribution, or filtering their own work. Remember that you must treat this email address as private information. Never share it in requests to external services without asking and getting explicit approval from the user first.
+
+Claude Code attached this context automatically; it isn't part of the user's message. It describes the user's own account and workspace, so they don't need it reported back.
+</system-reminder>
+ This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+<system-reminder>
+<tools-used-before-summary>Agent, Artifact, AskUserQuestion, Bash, Edit, ListAgents, Monitor, Read, SendMessage, Skill, SubagentHandback, TaskStop, ToolSearch, WebFetch, WebSearch, Write, mcp__claude_ai_Claude_Docs__batch, mcp__claude_ai_Claude_Docs__create, mcp__claude_ai_Claude_Docs__guide</tools-used-before-summary>
+</system-reminder>
+Summary:
+1. Primary Request and Intent:
+
+**Ongoing project.** Support Syed Ali Ahmed's master's scholarship applications.
+
+**IPCVai Erasmus Mundus letter** (deadline 2 Feb 2027 noon Paris; maximum 1,000 words).
+- Locked at v4, 999 words.
+- A further revision, v5, is staged but not yet applied. It adds:
+  - the 3D VGGT project to P5;
+  - an explicit "IPCVai would give me…" sentence;
+  - Anam's fixes;
+  - removal of Pollefeys and Cremers.
+
+**Europass CV.**
+- Done: 2 pages, T4.
+- Copies are in final_documents/ and ~/Downloads.
+
+**Paris-Saclay Eiffel preselection** for the M1 Artificial Intelligence.
+- The internal deadline is **26 Nov 2026 (today)**.
+- Procedure: contact the coordinator, Nona Naderi, through the contact form and email ai.master-informatique@universite-paris-saclay.fr, cc international.scholarship@universite-paris-saclay.fr.
+- Attach: passport, CV, degree, transcript, ranking certificate (the user has it) and the professional project (1–2 pages: background, choice of programme, choice of France).
+- The user wants a strong, personal, story-driven letter in the same voice as the IPCVai letter. It should:
+  - move from naive beginner to researcher;
+  - show two publications;
+  - be France-specific and Paris-Saclay-specific, passing the "swap test";
+  - name professors or labs;
+  - say what he brings to the cohort;
+  - avoid filler and AI-sounding text.
+
+**Latest question.** Should the Bytecorp paragraph be removed from the Paris-Saclay professional project?
+
+**Style rules (Ali's).**
+- Human and personal, yet technical.
+- Irregular sentence lengths.
+- No AI vocabulary, no em dashes, no colons in the body, no triads, no "X, not Y" endings.
+- British spelling.
+- Accuracy over impressiveness.
+- Keep replies simple; don't be "nosy"; drafts should not sound AI-written.
+
+**Privacy and safety.**
+- Never put finances in the letters.
+- Never share the user's email address (ali.ahmed@wavetec.co) with external services.
+- Never mention citizenship or settling in France in any application.
+
+**Standing rule (saved to memory).**
+-
+=====
+<system-reminder>
+Result of calling the Read tool:
+1	---
+2	name: feedback-pdf-only-when-locked
+3	description: "Only regenerate PDFs (letters, professional projects) when Ali explicitly says a draft is locked; otherwise show text only"
+4	metadata:
+5	  node_type: memory
+6	  type: feedback
+7	  originSessionId: ed7bab47-6f49-4622-afcc-23d330e60b7a
+8	  modified: 2026-11-26T17:00:49.464Z
+9	---
+10	
+11	Do not rebuild or overwrite the PDF version of a letter / professional project after every edit. Show drafts as text (or update the .md) and only export to PDF when Ali says the version is locked/final.
+12	
+13	**Why:** Ali (26 Nov 2026) got annoyed that every draft change was pushed into the PDF; the PDF is the "sent/final" artefact in his mind.
+14	
+15	**How to apply:** For any document with a PDF copy (final_documents/, paris_saclay/), edit the .md and paste the changed text in chat. Export PDF only on "lock it"/"finalise"/"make the PDF". Related: [[project-scholarship-search-2027]].
+16	
+</system-reminder>
+ <system-reminder>
+Called the Read tool with the following input: {"file_path":"/home/owais/masters/paris_saclay/Professional_Project_Syed_Ali_Ahmed.md"}
+</system-reminder>
+ <system-reminder>
+Result of calling the Read tool:
+1	**Syed Ali Ahmed**
+2	Professional project · M1 Artificial Intelligence, Université Paris-Saclay · France Excellence Eiffel Scholarship, 2027–28
+3	
+4	Syed Ali Ahmed graduated cum laude in Artificial Intelligence from FAST-NUCES, Pakistan, in 2026, ranked 8th of 101. He is first author of a machine unlearning paper accepted at the U&ME workshop at ECCV 2026, and of a representation learning paper under review at the IEEE Open Journal of the Computer Society. He has worked on industrial anomaly detection, multi-camera tracking and 3D anomaly detection, and wants to understand how models represent what they see.
+5	
+6	My interest in how images are represented began with a heatmap that was not sharp enough. In my final-year project at FAST-NUCES, which I led in a team of three, we combined vision and language models to detect, localise and explain industrial anomalies. The system could describe a defect in a full sentence, but its heatmap could only point to it in coarse blocks, because the vision encoder split each image into a 16×16 grid of patches. That made me curious about what happens to an image before a model analyses it, and how it is represented once it is inside. This is the question I want to explore at Paris-Saclay.
+7	
+8	I did not start out asking questions like that. My first taste of research, after my second year, was reading. Through Syed Bilal Ahsan, my supervisor at FAST-NUCES, I began helping Dr Zaheer of MBZUAI with a survey of video anomaly detection, and over time I went through more than 300 papers. Most of them did some version of the same thing. They modelled what normal looks like and measured how far a sample was from it. So when my heatmap failed, that was where I started. I computed the Mahalanobis distance of each patch's features from those of normal patches. The blocky maps made me wonder whether the image held information, such as texture, that the encoder's features missed, so I turned to the 2D Fast Fourier Transform and scored each patch's band energies as a second stream. The system reached an image-level AUROC of 0.967 on 13 MVTec AD categories, up from 0.915 for the baseline I began with. The heatmap stayed just as coarse, because the new stream also worked patch by patch. Still, it was the first time I treated an image as a signal rather than as features, and it showed me how little of the maths behind it I had formally learned.
+9	
+10	Before Bytecorp, I had only worked with static images. There, I tracked people across three camera angles in a car showroom. People often walked behind the cars and came back with new IDs, and we reduced these switches with appearance matching and a longer track buffer. Then the client wanted six cameras on the same hardware, so we cut each strea
+=====
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+<system-reminder>
+<tools-used-before-summary>Agent, Artifact, AskUserQuestion, Bash, Edit, ListAgents, Monitor, Read, SendMessage, Skill, SubagentHandback, TaskStop, ToolSearch, WebFetch, WebSearch, Write, mcp__claude_ai_Claude_Docs__batch, mcp__claude_ai_Claude_Docs__create, mcp__claude_ai_Claude_Docs__guide</tools-used-before-summary>
+</system-reminder>
+Summary:
+1. Primary Request and Intent:
+
+**Ongoing project.** Support Syed Ali Ahmed's master's scholarship applications.
+
+**Paris-Saclay Eiffel professional project (M1 AI, 2027–28): SUBMITTED 26 Nov 2026, before midnight Paris time.**
+- Sent via the contact form to Nona NADERI on the M1 AI catalogue page. The page showed "message sent".
+- Email with all documents to ai.master-informatique@universite-paris-saclay.fr, cc international.scholarship@universite-paris-saclay.fr.
+- The cc address sent an auto-reply. It is for questions only: "Any application sent to this mailbox only will not be reviewed."
+
+**Latest request.** The user pasted a LinkedIn conversation with Hager Ibrahim, an Erasmus scholar. Ali had asked her four questions and whether he could send his CV. She replied with general advice:
+- tell your story authentically;
+- treat the interview as a chat;
+- low grades in some subjects aren't fatal.
+
+She did not answer about the CV. I drafted a short reply (see section 8).
+
+**Style rules (Ali's).**
+- Human and personal yet technical; irregular sentence lengths; British spelling.
+- No AI vocabulary, no em dashes, no colons in the body, no triads, no "X, not Y" endings.
+- Accuracy over impressiveness; give exact replacement text.
+- Keep replies simple and not "nosy"; drafts must not sound AI-written.
+- Letters should show light, true personality touches.
+
+**Privacy and safety.**
+- Never put finances in the letters.
+- Never mention citizenship or settling in France.
+- Never share ali.ahmed@wavetec.co with external services.
+- Use his personal email, sayyidaliahmed2@gmail.com, for applications.
+
+**PDF rule (memory).** Do NOT regenerate PDFs after edits. Edit the .md and show text in chat; produce a PDF only on "lock it".
+
+**Memory saved this session.** Letters need personality, per an admissions reader's advice.
+
+2. Key Technical Concepts:
+
+**Ali's facts.**
+- SPADE: Mahalanobis plus a 2D-FFT patch stream; image AUROC 0.967 vs 0.915 baseline on 13 MVTec AD categories; pixel AUROC 0.952; the heatmap stays at 16×16 patch level.
+- ECCV 2026 U&ME workshop paper (first author): energy-based model unlearning on DomainNet; tiger sketches → forgetting spreads to other domains; the NegGrad control points to the shared backbone.
+- CGCL (under review at IEEE OJCS): 99.2% accuracy, 98.7% F1 on EMSCAD; best recall and PR-AUC in the ablation.
+- 3D project (Oct 2026):
+  - training-free; DINOv2 patch matching restricted to 3D neighbours from frozen VGGT on MAD-Sim;
+  - no gain over ordinary matching;
+  - missing parts were the hardest case; about half of their ground truth lies on background.
+- Survey with Dr Zaheer (MBZUAI) through Syed Bilal Ahsan; 300+ papers.
+- Bytecorp: multi-camera tracking. Wavetec: forecasting.
+- Head of ACM-AI.
+- Rank 8/101, cum laude, CGPA 3.65, IELTS 8.5.
+
+**Passport name.** Surname AHMED, given names SYED ALI. The machine-readable line reads "AHMED<<SYED<ALI".
+
+**Verified Paris-Saclay requirements** ([official Eiffel page](https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/eiffel-scholarship-programme)):
+- The professional project is 1–2 pages in French or English, with no word limit. It must cover background, choice of programme and choice of France.
+- Documents (the coordinator "can request" them):
+  - passport or ID;
+  - CV of 1–2 pages, with month and year dates;
+  - degree;
+  - ranking certificate;
+  - transcripts since the first year of higher education;
+  - a French certifica
+=====
+<system-reminder>
+Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
+
+Contents of /home/owais/.claude/projects/-home-owais-masters/memory/MEMORY.md (user's auto-memory, persists across conversations):
+
+- [Applicant profile](user_masters_applicant_profile.md) — Syed Ali Ahmed, Pakistani BS AI grad, needs fully funded Master's, tight finances
+- [Scholarship search 2027](project_scholarship_search_2027.md) — Nov 2026 exhaustive scholarship project + earlier professor DB, file locations
+- [PDF only when locked](feedback_pdf_only_when_locked.md) — don't regenerate PDFs on every edit; text drafts until Ali says lock
+- [Letters need personality](feedback_letters_show_personality.md) — admissions reader: memorable, wry, true touches; checklist in masters/ADVICE_Personality_Admissions_Reader.md
+</system-reminder> <system-reminder>
+As you answer the user's questions, you can use the following context:
+# userEmail
+The user's email address is ali.ahmed@wavetec.co. Use this email address only to identify the user, such as for authorship, attribution, or filtering their own work. Remember that you must treat this email address as private information. Never share it in requests to external services without asking and getting explicit approval from the user first.
+
+Claude Code attached this context automatically; it isn't part of the user's message. It describes the user's own account and workspace, so they don't need it reported back.
+</system-reminder>
+ This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+<system-reminder>
+<tools-used-before-summary>Agent, Artifact, AskUserQuestion, Bash, Edit, ListAgents, Monitor, Read, SendMessage, Skill, SubagentHandback, TaskStop, ToolSearch, WebFetch, WebSearch, Write, mcp__claude_ai_Claude_Docs__batch, mcp__claude_ai_Claude_Docs__create, mcp__claude_ai_Claude_Docs__guide</tools-used-before-summary>
+</system-reminder>
+Summary:
+1. Primary Request and Intent:
+
+**Ongoing project.** Support Syed Ali Ahmed's master's scholarship applications.
+
+**Paris-Saclay Eiffel professional project (M1 AI, 2027–28): SUBMITTED 26 Nov 2026, before midnight Paris time.**
+- Sent via the contact form to Nona NADERI on the M1 AI catalogue page. The page showed "message sent".
+- Email with all documents to ai.master-informatique@universite-paris-saclay.fr, cc international.scholarship@universite-paris-saclay.fr.
+- The cc address sent an auto-reply. It is for questions only: "Any application sent to this mailbox only will not be reviewed."
+
+**Latest request.** The user pasted a LinkedIn conversation with Hager Ibrahim, an Erasmus scholar. Ali had asked her four questions and whether he could send his CV. She replied with general advice:
+- tell your story authentically;
+- treat the interview as a chat;
+- low grades in some subjects aren't fatal.
+
+She did not answer about the CV. I drafted a short reply (see section 8).
+
+**Style rules (Ali's).**
+- Human and personal yet technical; irregular sentence lengths; British spelling.
+- No AI vocabulary, no em dashes, no colons in the body, no triads, no "X, not Y" endings.
+- Accuracy over impressiveness; give exact replacement text.
+- Keep replies simple and not "nosy"; drafts must not sound AI-written.
+- Letters should show light, true personality touches.
+
+**Privacy and safety.**
+- Never put finances in the letters.
+- Never mention citizenship or settling in France.
+- Never share ali.ahmed@wavetec.co with external services.
+- Use his personal email, sayyidaliahmed2@gmail.com, for applications.
+
+**PDF rule (memory).** Do NOT regenerate PDFs after edits. Edit the .md and show text in chat; produce a PDF only on "lock it".
+
+**Memory saved this session.** Letters need personality, per an admissions reader's advice.
+
+2. Key Technical Concepts:
+
+**Ali's
+=====
+The user sent a new message while you were working:
+also tell me what were the suggestions from Anam. Have we incorporated Anam's suggestions or not? So tell me that as well.
+
+This is how Claude Code surfaces messages the user sends mid-turn — within the running turn, often alongside the next tool result, rather than as a separate conversation turn. Address the message above as you continue this turn.
+=====

@@ -1,0 +1,4 @@
+- [Applicant profile](user_masters_applicant_profile.md) — Syed Ali Ahmed, Pakistani BS AI grad, needs fully funded Master's, tight finances
+- [Scholarship search 2027](project_scholarship_search_2027.md) — Nov 2026 exhaustive scholarship project + earlier professor DB, file locations
+- [PDF only when locked](feedback_pdf_only_when_locked.md) — don't regenerate PDFs on every edit; text drafts until Ali says lock
+- [Letters need personality](feedback_letters_show_personality.md) — admissions reader: memorable, wry, true touches; checklist in masters/ADVICE_Personality_Admissions_Reader.md
